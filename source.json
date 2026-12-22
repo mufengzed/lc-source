@@ -1,0 +1,107 @@
+{
+  "name": "Mufeng 软件源",
+  "identifier": "top.mufenglab.lcsource",
+  "subtitle": "GitHub 开源应用，自动更新",
+  "description": "所有 IPA 均链接到各项目官方 GitHub Release，由 GitHub Actions 每6小时自动检查更新。",
+  "iconURL": "https://github.com/mufengzed.png",
+  "tintColor": "#3B82F6",
+  "apps": [
+    {
+      "name": "文析助手 AsterLink",
+      "bundleIdentifier": "com.asterlink.app",
+      "developerName": "z7786",
+      "subtitle": "网盘聚合管理",
+      "localizedDescription": "聚合迅雷、夸克、百度等17家网盘，支持分享链接解析与下载。",
+      "iconURL": "https://github.com/z7786.png",
+      "tintColor": "#3B82F6",
+      "versions": [
+        {
+          "version": "2.6.0",
+          "buildVersion": "v2.6.0+260",
+          "date": "2026-12-05",
+          "localizedDescription": "- 播放保留双指缩放，三指和四指触摸立即撤回本轮变换。播放器新增字幕文字颜色设置，同目录下一集可延续手动音轨和内嵌字幕选择。\r\n- WebDAV 上传成功后清理 Android 文件选择器的缓存副本，失败时保留供重试。FTP、SMB 支持文件浏览、上传、下载和分类备份恢复。\r\n- 收藏恢复后显示内容和分类，缺少账号的收藏可从收藏页关联后打开。\r\n- 整文件夹下载按文件夹显示整体进度，点击后查看和管理各个文件，重启后保留分组。\r\n- 夸克账号下载优先使用快传，实验性功能新增默认开启的“夸克下载新接口”开关，关闭后重新取链和失败重试使用普通接口。\r\n- 更新夸克与 UC 游客下载受限提示，引导登录对应网盘并重新解析分享链接后下载。\r\n- 推荐资源预览支持文件下载与转存，优化搜索及解析页面的操作体验。\r\n- 优化播放器横竖屏切换、双击暂停和画面控制，改进下载管理布局。\r\n- 修复文件夹上传、跨盘传输和 Android 局域网传输的兼容问题。\r\n\r\n包含 Android ARM64 APK、Windows x64/ARM64 安装版与便携版、macOS Apple 芯片/Intel DMG 与",
+          "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.6.0%2B260/asterlink-2.6.0%2B260-ios-arm64-unsigned.ipa",
+          "size": 40347377,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Concat 字幕",
+      "bundleIdentifier": "com.jub0t.concat",
+      "developerName": "jub0t",
+      "subtitle": "本地视频字幕生成",
+      "localizedDescription": "本地 Whisper 生成视频字幕，不上传、不加水印。",
+      "iconURL": "https://github.com/jub0t.png",
+      "tintColor": "#10B981",
+      "versions": [
+        {
+          "version": "0.2.12",
+          "buildVersion": "v0.2.12",
+          "date": "2026-11-19",
+          "localizedDescription": "## Concat 0.2.12\n\nPhone exports finish again, Windows PCs without a graphics driver export, nothing you make is lost on the way out, and Concat now hears the beat of your music.\n\n### New\n\n- **Beats.** Switch on **Beats** under **Audio › Sound** and Concat listens to the song on your own device and marks every beat and bar along its clips. The tempo is shown, edits snap to the beats, and **Cut on beats** splits a clip on every beat or bar in one step, undone in one step. A video's soundtrack gets",
+          "downloadURL": "https://github.com/jub0t/Concat/releases/download/v0.2.12/Concat-0.2.12-ios-arm64.ipa",
+          "size": 95808584,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "subtitle": "免安装运行 IPA",
+      "localizedDescription": "在容器内运行 iOS 应用，突破3个应用限制。",
+      "iconURL": "https://github.com/LiveContainer.png",
+      "tintColor": "#8B5CF6",
+      "versions": [
+        {
+          "version": "3.8.0",
+          "buildVersion": "3.8.0",
+          "date": "2026-07-17",
+          "localizedDescription": "# ⚠️This build is OUTDATED. Please use [nightly version](https://github.com/LiveContainer/LiveContainer/releases/tag/nightly) instead.\r\n\r\n# LiveContainer 3.8.0\r\n\r\n> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> To install LiveContainer with built-in SideStore (`LiveContainer+SideStore.ipa`), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](ht",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "size": 4707271,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "SideStore",
+      "subtitle": "侧载签名工具",
+      "localizedDescription": "无需电脑的侧载与续签工具。",
+      "iconURL": "https://github.com/SideStore.png",
+      "tintColor": "#F59E0B",
+      "versions": [
+        {
+          "version": "0.7.0",
+          "buildVersion": "0.7.0-alpha",
+          "date": "2026-09-15",
+          "localizedDescription": "## Build Info\r\n\r\nBuilt at (UTC): `Fri Sep 11 21:25:58 2026`\r\nBuilt at (UTC date): `2026-09-11`\r\nCommit SHA: `6032424a0e56c1c319762e786099bdd9186a238b`\r\nVersion: `0.7.0-20260911.328+6032424a`\r\n\r\n#### What's Changed:\r\n- **fixes for 503 during sign-in**: There were some changes from apple server side which broke 0.6.4 and prior versions and prevent them from signing into sidestore. This temporary version addresses the sign-in issue with 503 status code\r\n\r\n#### Full Changelog: [0.6.4...0.7.0-alpha](",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
+          "size": 27770821,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
