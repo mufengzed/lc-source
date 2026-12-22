@@ -47,6 +47,11 @@ for cfg in json.load(open("apps-config.json", encoding="utf-8")):
     })
     print("ok:", cfg["name"], rel["tag_name"], asset["name"])
 
+try:
+    apps.extend(json.load(open("static-apps.json", encoding="utf-8")))
+except FileNotFoundError:
+    pass
+
 source = {
     "name": "Mufeng 软件源",
     "identifier": "top.mufenglab.lcsource",
