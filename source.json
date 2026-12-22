@@ -101,6 +101,30 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "LockIPCC27",
+      "bundleIdentifier": "com.fengqing.lockipcc27",
+      "developerName": "fengqing",
+      "subtitle": "锁 IPCC 防回滚",
+      "localizedDescription": "有锁卡贴机锁运营商配置工具。装前请备份，勿在应用内登录账号。",
+      "iconURL": "https://github.com/mufengzed.png",
+      "tintColor": "#EF4444",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-23",
+          "localizedDescription": "v1.0",
+          "downloadURL": "https://github.com/mufengzed/lc-source/releases/download/lockipcc27-v1.0/LockIPCC27_v1.0.ipa",
+          "size": 3455750,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ],
   "news": []
