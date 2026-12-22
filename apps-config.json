@@ -1,6 +1,80 @@
 [
-  {"repo":"z7786/wenxi","name":"文析助手 AsterLink","bundleIdentifier":"com.asterlink.app","developerName":"z7786","subtitle":"网盘聚合管理","localizedDescription":"聚合迅雷、夸克、百度等17家网盘，支持分享链接解析与下载。","iconURL":"https://github.com/z7786.png","tintColor":"#3B82F6","assetPattern":"ios-arm64-unsigned.ipa"},
-  {"repo":"jub0t/Concat","name":"Concat 字幕","bundleIdentifier":"com.jub0t.concat","developerName":"jub0t","subtitle":"本地视频字幕生成","localizedDescription":"本地 Whisper 生成视频字幕，不上传、不加水印。","iconURL":"https://github.com/jub0t.png","tintColor":"#10B981","assetPattern":".ipa"},
-  {"repo":"LiveContainer/LiveContainer","name":"LiveContainer","bundleIdentifier":"com.kdt.livecontainer","developerName":"LiveContainer","subtitle":"免安装运行 IPA","localizedDescription":"在容器内运行 iOS 应用，突破3个应用限制。","iconURL":"https://github.com/LiveContainer.png","tintColor":"#8B5CF6","assetPattern":"LiveContainer.ipa"},
-  {"repo":"SideStore/SideStore","name":"SideStore","bundleIdentifier":"com.SideStore.SideStore","developerName":"SideStore","subtitle":"侧载签名工具","localizedDescription":"无需电脑的侧载与续签工具。","iconURL":"https://github.com/SideStore.png","tintColor":"#F59E0B","assetPattern":"SideStore.ipa"}
+  {
+    "repo": "z7786/wenxi",
+    "name": "文析助手 AsterLink",
+    "bundleIdentifier": "com.asterlink.app",
+    "developerName": "z7786",
+    "subtitle": "网盘聚合管理",
+    "localizedDescription": "聚合迅雷、夸克、百度等17家网盘，支持分享链接解析与下载。",
+    "iconURL": "https://github.com/z7786.png",
+    "tintColor": "#3B82F6",
+    "assetPattern": "ios-arm64-unsigned.ipa"
+  },
+  {
+    "repo": "jub0t/Concat",
+    "name": "Concat 字幕",
+    "bundleIdentifier": "com.jub0t.concat",
+    "developerName": "jub0t",
+    "subtitle": "本地视频字幕生成",
+    "localizedDescription": "本地 Whisper 生成视频字幕，不上传、不加水印。",
+    "iconURL": "https://github.com/jub0t.png",
+    "tintColor": "#10B981",
+    "assetPattern": ".ipa"
+  },
+  {
+    "repo": "LiveContainer/LiveContainer",
+    "name": "LiveContainer",
+    "bundleIdentifier": "com.kdt.livecontainer",
+    "developerName": "LiveContainer",
+    "subtitle": "免安装运行 IPA",
+    "localizedDescription": "在容器内运行 iOS 应用，突破3个应用限制。",
+    "iconURL": "https://github.com/LiveContainer.png",
+    "tintColor": "#8B5CF6",
+    "assetPattern": "LiveContainer.ipa"
+  },
+  {
+    "repo": "SideStore/SideStore",
+    "name": "SideStore",
+    "bundleIdentifier": "com.SideStore.SideStore",
+    "developerName": "SideStore",
+    "subtitle": "侧载签名工具",
+    "localizedDescription": "无需电脑的侧载与续签工具。",
+    "iconURL": "https://github.com/SideStore.png",
+    "tintColor": "#F59E0B",
+    "assetPattern": "SideStore.ipa"
+  },
+  {
+    "repo": "huami1314/WCLab",
+    "name": "WCLab 微信实验室",
+    "bundleIdentifier": "com.huami.wclab",
+    "developerName": "huami1314",
+    "subtitle": "开关微信灰度实验",
+    "localizedDescription": "在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱。",
+    "iconURL": "https://github.com/huami1314.png",
+    "tintColor": "#07C160",
+    "assetPattern": ".ipa"
+  },
+  {
+    "repo": "huami1314/Facet",
+    "name": "Facet",
+    "bundleIdentifier": "com.huami.facet",
+    "developerName": "huami1314",
+    "subtitle": "钱包卡面与系统定制",
+    "localizedDescription": "iOS Wallet 卡面、状态栏与系统定制工具（iOS 26.0–27.4 beta 与 TrollStore）。",
+    "iconURL": "https://github.com/huami1314.png",
+    "tintColor": "#6366F1",
+    "assetPattern": ".ipa"
+  },
+  {
+    "repo": "mengangs/ipadn",
+    "name": "iPadn",
+    "bundleIdentifier": "app.local.iPadn",
+    "developerName": "mengangs",
+    "subtitle": "App Store IPA 下载器",
+    "localizedDescription": "iOS App Store IPA 下载与安装工具（GPL-2.0）。公开版停在 v2.3.5，新版在爱发电。",
+    "iconURL": "https://github.com/mengangs.png",
+    "tintColor": "#0EA5E9",
+    "assetPattern": "-unsigned.ipa",
+    "assetExclude": "lite"
+  }
 ]

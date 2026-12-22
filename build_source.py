@@ -19,7 +19,7 @@ for cfg in json.load(open("apps-config.json", encoding="utf-8")):
     for rel in releases:
         if rel.get("draft"): continue
         for a in rel["assets"]:
-            if a["name"].endswith(cfg["assetPattern"]):
+            if a["name"].endswith(cfg["assetPattern"]) and cfg.get("assetExclude","\0") not in a["name"]:
                 found = (rel, a); break
         if found: break
     if not found:
