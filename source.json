@@ -199,6 +199,30 @@
       }
     },
     {
+      "name": "BandPilot 频段领航",
+      "bundleIdentifier": "io.bandpilot.app",
+      "developerName": "budongdaimadejilao",
+      "subtitle": "频段分析与测速记录",
+      "localizedDescription": "识别运营商与当前驻留频段，结合本机测速给出频段建议。iOS 版只做分析与记录，不能锁频段。",
+      "iconURL": "https://github.com/budongdaimadejilao.png",
+      "tintColor": "#2563EB",
+      "versions": [
+        {
+          "version": "1.3.2",
+          "buildVersion": "v1.3.2",
+          "date": "2026-12-20",
+          "localizedDescription": "**BandPilot 1.3.2** — 去开屏广告 · 频段排行页恢复 · root 授权自动生效，Android APK + iOS 未签名 IPA。\n\n## 下载\n\n| 文件 | SHA-256 |\n| --- | --- |\n| [BandPilot-1.3.2-android10plus.apk](https://github.com/budongdaimadejilao/BandPilot/releases/download/v1.3.2/BandPilot-1.3.2-android10plus.apk) | `0d23ec94f718029eae40caa3c5794ad58270a1857881c5d836f2ec5b54fa6571` |\n| [BandPilot-1.3.2-android10plus.apk.sha256](https://github.com/budongdaimadejilao/BandPilot/releases/download/v1.3.2/BandPilot-1.3.2-android10plus.apk.sha256) | — |",
+          "downloadURL": "https://github.com/budongdaimadejilao/BandPilot/releases/download/v1.3.2/BandPilot-1.3.2-unsigned.ipa",
+          "size": 134699,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "LockIPCC27",
       "bundleIdentifier": "com.fengqing.lockipcc27",
       "developerName": "fengqing",
