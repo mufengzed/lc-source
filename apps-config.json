@@ -76,5 +76,16 @@
     "tintColor": "#0EA5E9",
     "assetPattern": "-unsigned.ipa",
     "assetExclude": "lite"
+  },
+  {
+    "repo": "mengangs/Cloudn",
+    "name": "Cloudn",
+    "bundleIdentifier": "com.mengangs.Cloudn",
+    "developerName": "mengangs",
+    "subtitle": "链接解析下载",
+    "localizedDescription": "网盘分享与短视频链接解析下载，本地解析、无服务器（AGPL-3.0）。",
+    "iconURL": "https://github.com/mengangs.png",
+    "tintColor": "#14B8A6",
+    "assetPattern": ".ipa"
   }
 ]
