@@ -87,5 +87,16 @@
     "iconURL": "https://github.com/mengangs.png",
     "tintColor": "#14B8A6",
     "assetPattern": ".ipa"
+  },
+  {
+    "repo": "budongdaimadejilao/BandPilot",
+    "name": "BandPilot 频段领航",
+    "bundleIdentifier": "io.bandpilot.app",
+    "developerName": "budongdaimadejilao",
+    "subtitle": "频段分析与测速记录",
+    "localizedDescription": "识别运营商与当前驻留频段，结合本机测速给出频段建议。iOS 版只做分析与记录，不能锁频段。",
+    "iconURL": "https://github.com/budongdaimadejilao.png",
+    "tintColor": "#2563EB",
+    "assetPattern": "-unsigned.ipa"
   }
 ]
