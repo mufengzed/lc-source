@@ -98,5 +98,27 @@
     "iconURL": "https://github.com/budongdaimadejilao.png",
     "tintColor": "#2563EB",
     "assetPattern": "-unsigned.ipa"
+  },
+  {
+    "repo": "Blueturboguy07/kneecap",
+    "name": "kneecap",
+    "bundleIdentifier": "com.publikhq.kneecap",
+    "developerName": "Blueturboguy07",
+    "subtitle": "本地视频剪辑与自动字幕",
+    "localizedDescription": "时间线剪切、转场、文字贴纸与本机自动字幕，无账号、无水印、无订阅（MIT）。早期项目。",
+    "iconURL": "https://github.com/Blueturboguy07.png",
+    "tintColor": "#EC4899",
+    "assetPattern": ".ipa"
+  },
+  {
+    "repo": "sngxpro3/Getipa",
+    "name": "Getipa",
+    "bundleIdentifier": "com.sngx.getipa",
+    "developerName": "sngxpro3",
+    "subtitle": "GitHub IPA 浏览下载",
+    "localizedDescription": "浏览搜索 GitHub Release 里的开源 IPA，本地下载、SHA256 校验与更新监控，中文界面（Apache-2.0）。",
+    "iconURL": "https://github.com/sngxpro3.png",
+    "tintColor": "#F97316",
+    "assetPattern": "-unsigned.ipa"
   }
 ]
