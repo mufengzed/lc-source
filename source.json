@@ -223,6 +223,54 @@
       }
     },
     {
+      "name": "kneecap",
+      "bundleIdentifier": "com.publikhq.kneecap",
+      "developerName": "Blueturboguy07",
+      "subtitle": "本地视频剪辑与自动字幕",
+      "localizedDescription": "时间线剪切、转场、文字贴纸与本机自动字幕，无账号、无水印、无订阅（MIT）。早期项目。",
+      "iconURL": "https://github.com/Blueturboguy07.png",
+      "tintColor": "#EC4899",
+      "versions": [
+        {
+          "version": "1.0.11",
+          "buildVersion": "v1.0.11",
+          "date": "2026-12-11",
+          "localizedDescription": "kneecap 1.0.11, built from commit fe6f9883dea8f8c2612dc3d8c43d6d798c6c3f72 (signin-gate).\n\n- `kneecap-1.0.11.apk`: the Android app. Open it on an Android phone to install it.\n- `kneecap-1.0.11.ipa`: the iPhone app file. It does not install by itself. Publik's Iris app installs it on your iPhone from a Mac (\"Install to mobile\").\n\nThe App Store page: https://apps.apple.com/app/id6834997513\n\nSHA-256:\n- `kneecap-1.0.11.apk`: c5f6bea8a1f6f816df6648d57dfb7959e67223e556567046985b3d9dae7ad9aa\n- `kneecap",
+          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.11/kneecap-1.0.11.ipa",
+          "size": 8558324,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Getipa",
+      "bundleIdentifier": "com.sngx.getipa",
+      "developerName": "sngxpro3",
+      "subtitle": "GitHub IPA 浏览下载",
+      "localizedDescription": "浏览搜索 GitHub Release 里的开源 IPA，本地下载、SHA256 校验与更新监控，中文界面（Apache-2.0）。",
+      "iconURL": "https://github.com/sngxpro3.png",
+      "tintColor": "#F97316",
+      "versions": [
+        {
+          "version": "1.5.9",
+          "buildVersion": "v1.5.9",
+          "date": "2026-12-24",
+          "localizedDescription": "Getipa v1.5.9 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro\n",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.9/Getipa-unsigned.ipa",
+          "size": 3355627,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "LockIPCC27",
       "bundleIdentifier": "com.fengqing.lockipcc27",
       "developerName": "fengqing",
