@@ -232,12 +232,12 @@
       "tintColor": "#EC4899",
       "versions": [
         {
-          "version": "1.0.11",
-          "buildVersion": "v1.0.11",
-          "date": "2026-12-11",
-          "localizedDescription": "kneecap 1.0.11, built from commit fe6f9883dea8f8c2612dc3d8c43d6d798c6c3f72 (signin-gate).\n\n- `kneecap-1.0.11.apk`: the Android app. Open it on an Android phone to install it.\n- `kneecap-1.0.11.ipa`: the iPhone app file. It does not install by itself. Publik's Iris app installs it on your iPhone from a Mac (\"Install to mobile\").\n\nThe App Store page: https://apps.apple.com/app/id6834997513\n\nSHA-256:\n- `kneecap-1.0.11.apk`: c5f6bea8a1f6f816df6648d57dfb7959e67223e556567046985b3d9dae7ad9aa\n- `kneecap",
-          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.11/kneecap-1.0.11.ipa",
-          "size": 8558324,
+          "version": "1.0.12",
+          "buildVersion": "v1.0.12",
+          "date": "2026-12-26",
+          "localizedDescription": "kneecap 1.0.12, built from commit 90c9435d947ff34ef59e283518723c2cbe343724 (main).\n\n- `kneecap-1.0.12.apk`: the Android app. Open it on an Android phone to install it.\n- `kneecap-1.0.12.ipa`: the iPhone app file. It does not install by itself. Publik's Iris app installs it on your iPhone from a Mac (\"Install to mobile\").\n\nThe App Store page: https://apps.apple.com/app/id6834997513\n\nSHA-256:\n- `kneecap-1.0.12.apk`: 4ffec690fcd3df5461de181ec3826e19db595b3c9cc1bbc580a7e0248696f68d\n- `kneecap-1.0.12",
+          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.12/kneecap-1.0.12.ipa",
+          "size": 8560268,
           "minOSVersion": "15.0"
         }
       ],
