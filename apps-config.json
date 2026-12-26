@@ -131,5 +131,16 @@
     "iconURL": "https://github.com/VincentGan260.png",
     "tintColor": "#06B6D4",
     "assetPattern": ".ipa"
+  },
+  {
+    "repo": "zhosix/LiquidGlassHelper",
+    "name": "液态玻璃助手",
+    "bundleIdentifier": "com.zhosix.glass",
+    "developerName": "zhosix",
+    "subtitle": "开启各 App 液态玻璃",
+    "localizedDescription": "数据层开启微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评、TikTok 液态玻璃，不注入、不重签、不越狱（GPL-3.0）。依赖沙盒逃逸改应用本地配置，风险自负。",
+    "iconURL": "https://github.com/zhosix.png",
+    "tintColor": "#38BDF8",
+    "assetPattern": ".ipa"
   }
 ]
