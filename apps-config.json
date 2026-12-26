@@ -120,5 +120,16 @@
     "iconURL": "https://github.com/sngxpro3.png",
     "tintColor": "#F97316",
     "assetPattern": "-unsigned.ipa"
+  },
+  {
+    "repo": "VincentGan260/GlassForSlabs",
+    "name": "直板也要玻璃",
+    "bundleIdentifier": "com.vct.glassforslabs",
+    "developerName": "VincentGan260",
+    "subtitle": "开启各 App 液态玻璃",
+    "localizedDescription": "为直板 iPhone 单独或批量开启微信、QQ、小红书、哔哩哔哩等应用的液态玻璃，支持状态检查与还原（GPL-3.0）。需访问目标应用本地数据，操作前完全退出目标应用并备份。",
+    "iconURL": "https://github.com/VincentGan260.png",
+    "tintColor": "#06B6D4",
+    "assetPattern": ".ipa"
   }
 ]
