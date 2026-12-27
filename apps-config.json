@@ -153,5 +153,16 @@
     "iconURL": "https://github.com/Ping-2o.png",
     "tintColor": "#A855F7",
     "assetPattern": "lara-f2.ipa"
+  },
+  {
+    "repo": "biglod/iphone18promax5ga",
+    "name": "运营商5GA助手",
+    "bundleIdentifier": "com.cbn5g.helper.orbitb7636514",
+    "developerName": "biglod",
+    "subtitle": "美版5G/5GA参数配置",
+    "localizedDescription": "美版iPhone运营商5G/5GA参数配置，移动/广电实测，电信未实测。改运营商参数，有锁卡贴机慎用，装前备份。",
+    "iconURL": "https://github.com/biglod.png",
+    "tintColor": "#22C55E",
+    "assetPattern": "_unsigned.ipa"
   }
 ]
