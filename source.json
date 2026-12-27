@@ -343,6 +343,30 @@
       }
     },
     {
+      "name": "运营商5GA助手",
+      "bundleIdentifier": "com.cbn5g.helper.orbitb7636514",
+      "developerName": "biglod",
+      "subtitle": "美版5G/5GA参数配置",
+      "localizedDescription": "美版iPhone运营商5G/5GA参数配置，移动/广电实测，电信未实测。改运营商参数，有锁卡贴机慎用，装前备份。",
+      "iconURL": "https://github.com/biglod.png",
+      "tintColor": "#22C55E",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "v1.4.0",
+          "date": "2026-12-27",
+          "localizedDescription": "# 运营商 5GA 助手 v1.4.0 (build 14) 更新\n\n旧版 1.3.4～1.3.9 已全部弃用，本版基于 1.3.3 干净重做，建议直接覆盖升级（同包名，备份不丢）：\n\n1. 移动/联通/电信/广电四家全部打开设置里的「独立 5G」开关，保留 5GA（广电软链变 74.0.2 也能开了）\n2. 补齐广电官方底稿缺失的 42 个 IMSConfig 参数\n3. 修复移动非 46000 号段能上网但打不了电话 / 无法接收短信（去掉硬编码 mnc000，改跟官方动态匹配）\n4. 修复双卡同运营商副卡漏写卡 LTE（如双卡移动只有一张卡有 5GA）的 Bug，以及 /var/mobile 路径漏判\n5. 新增「安全备份与恢复」：手动备注备份、SHA-256 校验、导出/导入、恢复前自动留安全点，兼容旧备份\n6. 新增微信赞赏码（支付宝/微信可切换），精简界面文案\n\n**用法 / 1.3.6～1.3.9 变 LTE 救回步骤：**\n覆盖安装 → 先在「安全备份与恢复」新建一份备份 → 确认「更改→PLMN 归属域」为「自动」→ 点「开启 5G/5GA」→ 手动关机等 10 秒再",
+          "downloadURL": "https://github.com/biglod/iphone18promax5ga/releases/download/v1.4.0/Operator5GA_1.4.0_b14_unsigned.ipa",
+          "size": 531173,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "LockIPCC27",
       "bundleIdentifier": "com.fengqing.lockipcc27",
       "developerName": "fengqing",
