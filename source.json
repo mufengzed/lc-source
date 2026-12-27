@@ -328,12 +328,12 @@
       "tintColor": "#A855F7",
       "versions": [
         {
-          "version": "1.0.27",
-          "buildVersion": "v1.0.27",
+          "version": "1.0.30",
+          "buildVersion": "v1.0.30",
           "date": "2026-12-27",
-          "localizedDescription": "# lara-f2 v1.0.27\n\nReview fixes for profile request optimization: static 404 fallback, URLCache/ETag\nhandling, and cache-reset/offline behavior.\n\n## Changes\n- **Static 404 now falls back to the Worker once before negative caching**:\n  `runUpdate()` no longer stops on a static-host 404. It tries the next base\n  (`https://lara-f2.pages.dev/v1`); a 200 from the Worker is accepted and cached.\n  Negative caching only happens when **both** static and Worker return 404\n  (`not-found:http-404`). If one ",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.27/lara-f2.ipa",
-          "size": 7155541,
+          "localizedDescription": "# lara-f2 v1.0.30\n\nP2 fixes: background/foreground lifecycle freeze (#94), A19 Pro sandbox MTE tag panic\n(#101), beta ANE selector struct-size probe (#100), RemoteCall synthetic-thread exact\nresolution + target-alive fallback (#99/#102), dirtyZero submenu DisclosureGroup\n(#37/#42), Gravity Lite iOS 27 snapshot path, SnowBoard Lite bundled-theme path, plus\nthe Cylinder-Reborn port (embedded Lua 5.5.1, 62 effects, catalog/prefs/preview) with\nfull MIT credits in Settings → Credits.\n\n## Changes\n- **",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.30/lara-f2.ipa",
+          "size": 11984616,
           "minOSVersion": "15.0"
         }
       ],
