@@ -328,12 +328,12 @@
       "tintColor": "#A855F7",
       "versions": [
         {
-          "version": "1.0.20",
-          "buildVersion": "v1.0.20",
+          "version": "1.0.27",
+          "buildVersion": "v1.0.27",
           "date": "2026-12-27",
-          "localizedDescription": "# lara-f2 v1.0.20\n\nH13/H12 compiler-clone compile/load fix for issue #8 comment 8114570665\n(iPhone13,2 / 24A446, subtype 4) and issue #47 (iPhone13,3 / 24A446).\n\n## Root cause\n- The v1.0.16–v1.0.19 clone package was created under `Documents/krw_tmp` as\n  `krw_clone_*` instead of the Terminus-proven layout\n  `Library/Application Support/krw-models/<NNNN>-<tag>-<UUID>.anepackage/`.\n  On the iPhone13,2/24A446 log the clone path was reached but no compile ever\n  succeeded (`krb h12 clone load failed",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.20/lara-f2.ipa",
-          "size": 6717467,
+          "localizedDescription": "# lara-f2 v1.0.27\n\nReview fixes for profile request optimization: static 404 fallback, URLCache/ETag\nhandling, and cache-reset/offline behavior.\n\n## Changes\n- **Static 404 now falls back to the Worker once before negative caching**:\n  `runUpdate()` no longer stops on a static-host 404. It tries the next base\n  (`https://lara-f2.pages.dev/v1`); a 200 from the Worker is accepted and cached.\n  Negative caching only happens when **both** static and Worker return 404\n  (`not-found:http-404`). If one ",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.27/lara-f2.ipa",
+          "size": 7155541,
           "minOSVersion": "15.0"
         }
       ],
