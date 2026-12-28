@@ -232,12 +232,12 @@
       "tintColor": "#EC4899",
       "versions": [
         {
-          "version": "1.0.12",
-          "buildVersion": "v1.0.12",
-          "date": "2026-12-26",
-          "localizedDescription": "kneecap 1.0.12, built from commit 90c9435d947ff34ef59e283518723c2cbe343724 (main).\n\n- `kneecap-1.0.12.apk`: the Android app. Open it on an Android phone to install it.\n- `kneecap-1.0.12.ipa`: the iPhone app file. It does not install by itself. Publik's Iris app installs it on your iPhone from a Mac (\"Install to mobile\").\n\nThe App Store page: https://apps.apple.com/app/id6834997513\n\nSHA-256:\n- `kneecap-1.0.12.apk`: 4ffec690fcd3df5461de181ec3826e19db595b3c9cc1bbc580a7e0248696f68d\n- `kneecap-1.0.12",
-          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.12/kneecap-1.0.12.ipa",
-          "size": 8560268,
+          "version": "1.0.13",
+          "buildVersion": "v1.0.13",
+          "date": "2026-12-27",
+          "localizedDescription": "**New** - Report a Bug: the button at the top right and on the app's icon opens a page that goes to the people who build the app.\nYou can write what went wrong and add screenshots. It works before you sign in too.\nThe page shows what goes with your text before you send it. Your projects and videos stay on your phone.\n\nkneecap 1.0.13, built from commit 1bf9b9a5f535daaba8f93d33f54cb75f33b51967 (signin-gate).\n\n- `kneecap-1.0.13.apk`: the Android app. Open it on an Android phone to install it.\n- `kn",
+          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.13/kneecap-1.0.13.ipa",
+          "size": 8576982,
           "minOSVersion": "15.0"
         }
       ],
@@ -328,12 +328,12 @@
       "tintColor": "#A855F7",
       "versions": [
         {
-          "version": "1.0.30",
-          "buildVersion": "v1.0.30",
+          "version": "1.0.31",
+          "buildVersion": "v1.0.31",
           "date": "2026-12-27",
-          "localizedDescription": "# lara-f2 v1.0.30\n\nP2 fixes: background/foreground lifecycle freeze (#94), A19 Pro sandbox MTE tag panic\n(#101), beta ANE selector struct-size probe (#100), RemoteCall synthetic-thread exact\nresolution + target-alive fallback (#99/#102), dirtyZero submenu DisclosureGroup\n(#37/#42), Gravity Lite iOS 27 snapshot path, SnowBoard Lite bundled-theme path, plus\nthe Cylinder-Reborn port (embedded Lua 5.5.1, 62 effects, catalog/prefs/preview) with\nfull MIT credits in Settings → Credits.\n\n## Changes\n- **",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.30/lara-f2.ipa",
-          "size": 11984616,
+          "localizedDescription": "# lara-f2 v1.0.31\n\nP3 batch: emoji/font overwrite safety (#105), unsupported-build fail-closed (#106),\nGravity Lite iOS 27 live fallback, Cylinder-Reborn honest NOT WORKING labels,\nStatBar/force-quit lifecycle safety (#94), Powercuff safe restore (#99), wide-VA\nRemoteCall pointer equality (#92), 24A446 PTOV table >16 fix (#111), and stale\nnegative profile cache/retry fix (#109).\n\n## Changes\n- **#105 emoji/system-critical font safety:** shared `FontOverwriteSafety` blocks\n  emoji/CoreAddition/Key",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.31/lara-f2.ipa",
+          "size": 11966175,
           "minOSVersion": "15.0"
         }
       ],
