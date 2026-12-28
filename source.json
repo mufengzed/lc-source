@@ -232,12 +232,12 @@
       "tintColor": "#EC4899",
       "versions": [
         {
-          "version": "1.0.13",
-          "buildVersion": "v1.0.13",
-          "date": "2026-12-27",
-          "localizedDescription": "**New** - Report a Bug: the button at the top right and on the app's icon opens a page that goes to the people who build the app.\nYou can write what went wrong and add screenshots. It works before you sign in too.\nThe page shows what goes with your text before you send it. Your projects and videos stay on your phone.\n\nkneecap 1.0.13, built from commit 1bf9b9a5f535daaba8f93d33f54cb75f33b51967 (signin-gate).\n\n- `kneecap-1.0.13.apk`: the Android app. Open it on an Android phone to install it.\n- `kn",
-          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.13/kneecap-1.0.13.ipa",
-          "size": 8576982,
+          "version": "1.0.14",
+          "buildVersion": "v1.0.14",
+          "date": "2026-12-28",
+          "localizedDescription": "**Repaired on iPhone** - Some vertical videos came out squeezed into a square after the export. These are videos whose pixels are not square, for example files from some editors and converters. They now keep their true shape.\nVideos from the normal iPhone camera did not have this fault in our tests.\nIf a video still looks wrong, tap the bug button and tell us which app or camera made it.\n\nkneecap 1.0.14, built from commit 6f6f9e8a96bbd8e1e3ec50b346245327e2e0ecac (signin-gate).\n\n- `kneecap-1.0.14",
+          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.14/kneecap-1.0.14.ipa",
+          "size": 8582115,
           "minOSVersion": "15.0"
         }
       ],
