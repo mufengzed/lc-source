@@ -328,12 +328,12 @@
       "tintColor": "#A855F7",
       "versions": [
         {
-          "version": "1.0.33",
-          "buildVersion": "v1.0.33",
+          "version": "1.0.40",
+          "buildVersion": "v1.0.40",
           "date": "2026-12-28",
-          "localizedDescription": "# lara-f2 v1.0.33\n\nPR integration release: A19 Pro MTE mitigations (#120/#141), system/animation/camera\ntweaks + safe Solarium + SBCustomizer fixes (#119), contributor Tweak Loader / recipe SDK /\nSnowBoard 2.0 compatibility (#130), plus the main-menu button label fix.\n\n## Changes\n- **#141 A19 MTE ANE cleanup:** after the socket carrier becomes active, unload ANE\n  models, close the IOKit connection and release cached ANE client/state.\n- **#120 VFS-only Font Overwrite + label fix:** **Initialize ",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.33/lara-f2.ipa",
-          "size": 12317007,
+          "localizedDescription": "# lara-f2 v1.0.40\n\nFinal stability sprint: all 18 Terminus template families, MTE ANE-direct fallback\n(no `-14` refusal), RemoteCall inflight/profile offsets, vnode/VFS hardening.\n\n## Changes\n- Bundled all 18 sealed Terminus templates (added read/zero s4/s5/s10 families) and\n  verified manifest size/SHA-256; sealed-template validation now covers all profiles.\n- MTE/42-bit: if socket carrier fails, run validated ANE-direct F2 sel0/23-op\n  read/write models (sealed templates verified) instead of r",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.40/lara-f2.ipa",
+          "size": 12437371,
           "minOSVersion": "15.0"
         }
       ],
@@ -352,12 +352,12 @@
       "tintColor": "#22C55E",
       "versions": [
         {
-          "version": "1.4.0",
-          "buildVersion": "v1.4.0",
-          "date": "2026-12-27",
-          "localizedDescription": "# 运营商 5GA 助手 v1.4.0 (build 14) 更新\n\n旧版 1.3.4～1.3.9 已全部弃用，本版基于 1.3.3 干净重做，建议直接覆盖升级（同包名，备份不丢）：\n\n1. 移动/联通/电信/广电四家全部打开设置里的「独立 5G」开关，保留 5GA（广电软链变 74.0.2 也能开了）\n2. 补齐广电官方底稿缺失的 42 个 IMSConfig 参数\n3. 修复移动非 46000 号段能上网但打不了电话 / 无法接收短信（去掉硬编码 mnc000，改跟官方动态匹配）\n4. 修复双卡同运营商副卡漏写卡 LTE（如双卡移动只有一张卡有 5GA）的 Bug，以及 /var/mobile 路径漏判\n5. 新增「安全备份与恢复」：手动备注备份、SHA-256 校验、导出/导入、恢复前自动留安全点，兼容旧备份\n6. 新增微信赞赏码（支付宝/微信可切换），精简界面文案\n\n**用法 / 1.3.6～1.3.9 变 LTE 救回步骤：**\n覆盖安装 → 先在「安全备份与恢复」新建一份备份 → 确认「更改→PLMN 归属域」为「自动」→ 点「开启 5G/5GA」→ 手动关机等 10 秒再",
-          "downloadURL": "https://github.com/biglod/iphone18promax5ga/releases/download/v1.4.0/Operator5GA_1.4.0_b14_unsigned.ipa",
-          "size": 531173,
+          "version": "1.4.1",
+          "buildVersion": "v1.4.1",
+          "date": "2026-12-28",
+          "localizedDescription": "> 本版基于 `v1.4.0` 针对大家反馈的 VoNR 开关隐藏、iOS `27.3.1` 出现 `74.0` 文件、双卡通话异常及体验细节进行修复优化，**推荐直接同包名覆盖升级**（已有备份不丢）。\n\n### 本次更新\n- **恢复四家「独立 5G 语音（VoNR）」开关**：移动、联通、电信、广电统一开启 `ShowVoNRSwitch = YES` 与 `SupportsVoNR = YES`；卡片副行新增 `VoNR已开` / `VoNR隐藏` 提示，方便通话异常时手动关闭回退 VoLTE。\n- **兼容 iOS `27.3.1` 的 `74.0` Overlay 文件**：移动、联通、电信必写列表扩展为 `73.0 / 74.0 / 74.0.2`；手动 PLMN 模式下若原软链指向 `74.0.plist` 则保留该后缀。\n- **补全防回写锁真实日志**：写入成功后把全部工作目录的 `0555`、`uchg` 状态及真实 `chflags` 错误码写入 `engine_log.txt`，便于定位系统差异。\n- **体验与细节补全**：\n  - 新增简洁蓝白 `5GA`",
+          "downloadURL": "https://github.com/biglod/iphone18promax5ga/releases/download/v1.4.1/Operator5GA_1.4.1_b15_unsigned.ipa",
+          "size": 571157,
           "minOSVersion": "15.0"
         }
       ],
