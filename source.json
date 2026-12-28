@@ -328,12 +328,12 @@
       "tintColor": "#A855F7",
       "versions": [
         {
-          "version": "1.0.40",
-          "buildVersion": "v1.0.40",
+          "version": "1.1.3",
+          "buildVersion": "v1.1.3",
           "date": "2026-12-28",
-          "localizedDescription": "# lara-f2 v1.0.40\n\nFinal stability sprint: all 18 Terminus template families, MTE ANE-direct fallback\n(no `-14` refusal), RemoteCall inflight/profile offsets, vnode/VFS hardening.\n\n## Changes\n- Bundled all 18 sealed Terminus templates (added read/zero s4/s5/s10 families) and\n  verified manifest size/SHA-256; sealed-template validation now covers all profiles.\n- MTE/42-bit: if socket carrier fails, run validated ANE-direct F2 sel0/23-op\n  read/write models (sealed templates verified) instead of r",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.40/lara-f2.ipa",
-          "size": 12437371,
+          "localizedDescription": "# lara-f2 v1.1.3 — hotfix\n\nHotfix for h12/A13 crash/null guards, MTE selftest panic/slowness, and v1.1.2 release\nasset mismatch.\n\n## Changes\n- `krw_clone_mlir` null/empty guards + `gANEModel` guard in `krw_init_open`; subtype 3\n  tries native h12 then falls back to h17 when legacy h12 artifacts are absent.\n- `krw_selftest` MTE/wide-VA read-only safe mode (2 header reads + timing; skips all\n  destructive scratch writes/latency loops); non-MTE 24A435 keeps full selftest.\n- Re-uploaded correct v1.1",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.1.3/lara-f2.ipa",
+          "size": 14460744,
           "minOSVersion": "15.0"
         }
       ],
@@ -352,12 +352,12 @@
       "tintColor": "#22C55E",
       "versions": [
         {
-          "version": "1.4.1",
-          "buildVersion": "v1.4.1",
+          "version": "1.4.3",
+          "buildVersion": "v1.4.3",
           "date": "2026-12-28",
-          "localizedDescription": "> 本版基于 `v1.4.0` 针对大家反馈的 VoNR 开关隐藏、iOS `27.3.1` 出现 `74.0` 文件、双卡通话异常及体验细节进行修复优化，**推荐直接同包名覆盖升级**（已有备份不丢）。\n\n### 本次更新\n- **恢复四家「独立 5G 语音（VoNR）」开关**：移动、联通、电信、广电统一开启 `ShowVoNRSwitch = YES` 与 `SupportsVoNR = YES`；卡片副行新增 `VoNR已开` / `VoNR隐藏` 提示，方便通话异常时手动关闭回退 VoLTE。\n- **兼容 iOS `27.3.1` 的 `74.0` Overlay 文件**：移动、联通、电信必写列表扩展为 `73.0 / 74.0 / 74.0.2`；手动 PLMN 模式下若原软链指向 `74.0.plist` 则保留该后缀。\n- **补全防回写锁真实日志**：写入成功后把全部工作目录的 `0555`、`uchg` 状态及真实 `chflags` 错误码写入 `engine_log.txt`，便于定位系统差异。\n- **体验与细节补全**：\n  - 新增简洁蓝白 `5GA`",
-          "downloadURL": "https://github.com/biglod/iphone18promax5ga/releases/download/v1.4.1/Operator5GA_1.4.1_b15_unsigned.ipa",
-          "size": 571157,
+          "localizedDescription": "# 运营商 5GA 助手 v1.4.3 (build 17)\n\n> 本版基于 `v1.4.2` 全面焕新原生玻璃质感 UI 与自动深色模式，修复写入等待阶段「6/6 卡住」与进度条跳变，动态适配未来 iOS Overlay 版本，并新增二级强力重置、旧自动快照清理与安装包自检。**推荐直接同包名覆盖升级**（纯未签名，请用自己的 Apple ID 自签）。\n\n### 本次更新\n\n#### 视觉与交互焕新\n- **原生玻璃质感 UI 与自动深色模式**：解除浅色锁定，自动适配系统深浅色；主界面、赞赏页、日志页统一铺设纯 UIKit 环境光晕毛玻璃底与高光细边磨砂卡片，搭配原生胶囊按钮、SF Symbols 图标、触觉反馈、原生 `UIMenu`（含 PLMN 归属域二级菜单）及半屏赞赏弹层（深色模式下二维码保持纯白底确保扫码正常）。零新增系统框架、零图片资源膨胀，UI 改版较 `v1.4.3` 初版仅增约 6 KB。\n- **修复顶栏大标题重叠**：恢复滚动视图与导航栏的 `setContentScrollView:forEdge:` 及安全区联动，大标题留白与滚动收起过渡正常。\n\n##",
+          "downloadURL": "https://github.com/biglod/iphone18promax5ga/releases/download/v1.4.3/Operator5GA_1.4.3_b17_unsigned.ipa",
+          "size": 613722,
           "minOSVersion": "15.0"
         }
       ],
