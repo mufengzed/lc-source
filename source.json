@@ -328,12 +328,12 @@
       "tintColor": "#A855F7",
       "versions": [
         {
-          "version": "1.0.31",
-          "buildVersion": "v1.0.31",
-          "date": "2026-12-27",
-          "localizedDescription": "# lara-f2 v1.0.31\n\nP3 batch: emoji/font overwrite safety (#105), unsupported-build fail-closed (#106),\nGravity Lite iOS 27 live fallback, Cylinder-Reborn honest NOT WORKING labels,\nStatBar/force-quit lifecycle safety (#94), Powercuff safe restore (#99), wide-VA\nRemoteCall pointer equality (#92), 24A446 PTOV table >16 fix (#111), and stale\nnegative profile cache/retry fix (#109).\n\n## Changes\n- **#105 emoji/system-critical font safety:** shared `FontOverwriteSafety` blocks\n  emoji/CoreAddition/Key",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.31/lara-f2.ipa",
-          "size": 11966175,
+          "version": "1.0.33",
+          "buildVersion": "v1.0.33",
+          "date": "2026-12-28",
+          "localizedDescription": "# lara-f2 v1.0.33\n\nPR integration release: A19 Pro MTE mitigations (#120/#141), system/animation/camera\ntweaks + safe Solarium + SBCustomizer fixes (#119), contributor Tweak Loader / recipe SDK /\nSnowBoard 2.0 compatibility (#130), plus the main-menu button label fix.\n\n## Changes\n- **#141 A19 MTE ANE cleanup:** after the socket carrier becomes active, unload ANE\n  models, close the IOKit connection and release cached ANE client/state.\n- **#120 VFS-only Font Overwrite + label fix:** **Initialize ",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.33/lara-f2.ipa",
+          "size": 12317007,
           "minOSVersion": "15.0"
         }
       ],
