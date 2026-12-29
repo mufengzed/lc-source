@@ -136,12 +136,12 @@
       "tintColor": "#6366F1",
       "versions": [
         {
-          "version": "0.4.0",
-          "buildVersion": "v0.4.0",
+          "version": "0.4.3",
+          "buildVersion": "v0.4.3",
           "date": "2026-12-29",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.0/CHANGELOG_ZH-CN.md)\n\n## [0.4.0] - 2026-12-29\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Real App Icon** (Tools → Real App Icon): replace an app's actual Home Screen icon, with separate **light and dark** icons — set a dark icon even for apps that don't ship one. Automatic backup and one-tap restore. Apps that use the new iOS 26 layered icon are detected and flagged as possibly unsupported.\n- **WeType (微信输入法) Skin** (Tools → W",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.0/Facet_0.4.0.ipa",
-          "size": 3953348,
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.3/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Status bar clock seconds**: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n- **Custom path replacement (advanced)**: in System Font, replace the font at any system path you specify with a font you pick.\n- **Auto target on import**: importing a Chinese font now auto-selects the Chinese target, so a",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
+          "size": 4102909,
           "minOSVersion": "15.0"
         }
       ],
@@ -232,12 +232,12 @@
       "tintColor": "#EC4899",
       "versions": [
         {
-          "version": "1.0.14",
-          "buildVersion": "v1.0.14",
-          "date": "2026-12-28",
-          "localizedDescription": "**Repaired on iPhone** - Some vertical videos came out squeezed into a square after the export. These are videos whose pixels are not square, for example files from some editors and converters. They now keep their true shape.\nVideos from the normal iPhone camera did not have this fault in our tests.\nIf a video still looks wrong, tap the bug button and tell us which app or camera made it.\n\nkneecap 1.0.14, built from commit 6f6f9e8a96bbd8e1e3ec50b346245327e2e0ecac (signin-gate).\n\n- `kneecap-1.0.14",
-          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.14/kneecap-1.0.14.ipa",
-          "size": 8582115,
+          "version": "1.0.15",
+          "buildVersion": "v1.0.15",
+          "date": "2026-12-29",
+          "localizedDescription": "Kneecap 1.0.15\n\n- The preview shows every frame now. Before, it could keep an old picture, for example at speed 3x.\n- Films that you pick together go one after the other, with no black gap. Before, they went on top of each other, and the preview became slow.\n- The Projects page opens much faster when you have many projects.\n\nkneecap 1.0.15, built from commit dbba9152f6eb657e231cddfd5d43220068d2bd0a (signin-gate).\n\n- `kneecap-1.0.15.apk`: the Android app. Open it on an Android phone to install it",
+          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.15/kneecap-1.0.15.ipa",
+          "size": 8583005,
           "minOSVersion": "15.0"
         }
       ],
