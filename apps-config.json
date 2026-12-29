@@ -164,5 +164,16 @@
     "iconURL": "https://github.com/biglod.png",
     "tintColor": "#22C55E",
     "assetPattern": "_unsigned.ipa"
+  },
+  {
+    "repo": "kolbicz/Cyanide-terminus",
+    "name": "Cyanide",
+    "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+    "developerName": "kolbicz",
+    "subtitle": "iOS 27 调整加载器（Beta）",
+    "localizedDescription": "Terminus分支，桌面网格/Dock/主题调整。仅部分iOS 27机型确认可用，16 Pro Max未适配，装前备份。",
+    "iconURL": "https://github.com/kolbicz.png",
+    "tintColor": "#10B981",
+    "assetPattern": ".ipa"
   }
 ]
