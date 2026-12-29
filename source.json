@@ -136,12 +136,12 @@
       "tintColor": "#6366F1",
       "versions": [
         {
-          "version": "0.4.3",
-          "buildVersion": "v0.4.3",
+          "version": "0.4.4",
+          "buildVersion": "v0.4.4",
           "date": "2026-12-29",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.3/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Status bar clock seconds**: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n- **Custom path replacement (advanced)**: in System Font, replace the font at any system path you specify with a font you pick.\n- **Auto target on import**: importing a Chinese font now auto-selects the Chinese target, so a",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
-          "size": 4102909,
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.4/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the A18 / M5 (iPhone 16 series) devices being unsupported.\n- Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\n\n### Changed\n\n- App icon changes now batch — change several apps, then refresh the Home Screen once.\n\n",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
+          "size": 4107636,
           "minOSVersion": "15.0"
         }
       ],
@@ -280,12 +280,12 @@
       "tintColor": "#06B6D4",
       "versions": [
         {
-          "version": "2.2",
-          "buildVersion": "v2.2",
-          "date": "2026-12-23",
-          "localizedDescription": "v2.2 更新日志\n\n新增应用\n· 新增 Facebook：开启系统原生玻璃底栏，作用于当前安装的全部账号。\n· 新增 Instagram：可按账号选择系统原生样式或 Instagram 样式，并支持检查、开启、关闭和还原。\n· 新增 YouTube：开启播放器控制栏、迷你播放器等毛玻璃效果，首页底部导航暂不支持。\n\nTikTok\n· 恢复写入：支持 TikTok 48.3.0，同步底栏开关与启动快照，检查、开启、关闭和还原都可以使用。\n\n问题修复\n· 修复 Instagram 新版配置无法识别的问题，检查、开启、关闭和还原可正常使用。\n· 问题自查更简单：直接说明每一步怎么操作，共享证书导致无法访问时提示把 Bundle ID 改成证书对应的包名。\n· 错误报告更完整：详细检测结果和操作日志统一放进导出的错误报告。\n\n温馨提示：可直接覆盖安装，无需卸载，本机备份会保留。重签时保持默认设置，操作前请先完全退出目标应用。小红书仅支持 iOS 27.1 及以上系统，效果失效后重新开启一次即可。本工具免费开源发布，严禁倒卖。",
-          "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.2/GlassForSlabs_2.2.ipa",
-          "size": 8179061,
+          "version": "2.3",
+          "buildVersion": "v2.3",
+          "date": "2026-12-29",
+          "localizedDescription": "v2.3 更新日志\n\n新增应用\n· 新增腾讯视频：可开启系统原生玻璃底栏，界面适配问题较多，请谨慎开启。\n\nX\n· 适配 X 12.53，按账号开启七项液态玻璃效果；官方高光入口已开放，高光本身默认关闭，可在 X 的「设置和隐私 → 外观」中开启。\n\nTikTok\n· 支持亚太版：全球版和亚太版都可以检查、开启、关闭和还原底栏液态玻璃。\n\n温馨提示：操作前请先完全退出目标应用；重签时保持默认设置即可。本工具免费开源发布，严禁倒卖。",
+          "downloadURL": "https://github.com/VincentGan260/GlassForSlabs/releases/download/v2.3/GlassForSlabs_2.3.ipa",
+          "size": 8333160,
           "minOSVersion": "15.0"
         }
       ],
@@ -328,12 +328,12 @@
       "tintColor": "#A855F7",
       "versions": [
         {
-          "version": "2.0.3",
-          "buildVersion": "v2.0.3-terminus",
+          "version": "2.0.4",
+          "buildVersion": "v2.0.4-terminus",
           "date": "2026-12-28",
-          "localizedDescription": "# v2.0.3-terminus — hybrid smart port (audit 190)\r\n\r\nOff-main prerelease on `terminus-only` (main/release untouched).\r\n\r\n## What changed\r\n\r\n### 39-bit classic path restored (lara main v1.1.3 proven primitive)\r\n- Restored F2 sel0/23-op templates + profile-driven socket carrier + H12/H13\r\n  clone transport (`f2leak_tpl*.hwx`, `leak23*.hwx`, `terminus_backend.*`).\r\n- Clone architecture is profile-driven (`clone_architecture` preferred, subtype\r\n  fallback); direct remains preferred when available.\r",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.3-terminus/lara-f2.ipa",
-          "size": 15665715,
+          "localizedDescription": "# v2.0.4-terminus — MTE aned panic fix\r\n\r\nOff-main prerelease on `terminus-only` (main/release untouched).\r\n\r\n## Root cause\r\n\r\nTwo MTE-device panic reports (iPhone19,4 27.1 24A94232 and iPhone18,3 27.0.1\r\n24A446) both panicked in `aned` inside `AppleH16ANEInterface` with a\r\nsynchronous MTE tag check fault (`ESR 0x96000011`, corrupted pointer tag `0xf4`\r\nvs memory tag `0xf7`).\r\n\r\nConfirmed against `lxreeeeeeeeenz/mte-ane-research` findings: the ANE HWX\r\nparser DMA OOB write on MTE hardware bypass",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
+          "size": 15668370,
           "minOSVersion": "15.0"
         }
       ],
@@ -358,6 +358,30 @@
           "localizedDescription": "# 运营商 5GA 助手 v1.4.5 (build 18)\n\n> 本版为相对于 `v1.4.3 (build 17)` 的**重大视觉与架构升级**：正式切换 **`macos-26` + Xcode 26.6 + `iPhoneOS26.5.sdk`** 编译，解锁真正的 iOS 26/27 **Liquid Glass** 原生液态玻璃质感；全部二级界面、图标与启动页全面焕新；同时完成源码模块化拆分、日志性能修复与声明清理。**同包名（`com.cbn5g.helper.orbitb7636514`）可直接覆盖升级，原备份不丢。**\n\n---\n\n### 相对 `v1.4.3 (build 17)` 的完整更新报告\n\n#### 1. 真 Liquid Glass 与全界面焕新\n- **切换 `iPhoneOS26.5.sdk` 原生液态玻璃**：此前 `v1.4.3` 受限于 Linux `iPhoneOS16.5.sdk`，仅系统弹窗/菜单呈现液态玻璃；本版由 Xcode 26.6 编译（`minos 15.0` / `sdk 26.5`），全面启用原生悬浮折射胶囊导航栏，并通过",
           "downloadURL": "https://github.com/biglod/iphone18promax5ga/releases/download/v1.4.5/Operator5GA_1.4.5_b18_sdk26.5_unsigned.ipa",
           "size": 1126245,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Cyanide",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "developerName": "kolbicz",
+      "subtitle": "iOS 27 调整加载器（Beta）",
+      "localizedDescription": "Terminus分支，桌面网格/Dock/主题调整。仅部分iOS 27机型确认可用，16 Pro Max未适配，装前备份。",
+      "iconURL": "https://github.com/kolbicz.png",
+      "tintColor": "#10B981",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "beta-6",
+          "date": "2026-12-29",
+          "localizedDescription": "# Cyanide Terminus — Beta 6\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates and Lock Screen Duration, stay on until you undo them. Back up anything important first.\n\nBeta 6 brings tweaks to the iPhone 16 family and the iPhone 15 Pro Max on iOS 27.2.1, and to a first iPad, the iPad Air 5. iPad Dock works on iOS 27, the iPad gets its own landsca",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-6/Cyanide-2.0.8-beta6.ipa",
+          "size": 7976119,
           "minOSVersion": "15.0"
         }
       ],
