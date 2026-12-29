@@ -328,12 +328,12 @@
       "tintColor": "#A855F7",
       "versions": [
         {
-          "version": "1.1.3",
-          "buildVersion": "v1.1.3",
+          "version": "2.0.3",
+          "buildVersion": "v2.0.3-terminus",
           "date": "2026-12-28",
-          "localizedDescription": "# lara-f2 v1.1.3 — hotfix\n\nHotfix for h12/A13 crash/null guards, MTE selftest panic/slowness, and v1.1.2 release\nasset mismatch.\n\n## Changes\n- `krw_clone_mlir` null/empty guards + `gANEModel` guard in `krw_init_open`; subtype 3\n  tries native h12 then falls back to h17 when legacy h12 artifacts are absent.\n- `krw_selftest` MTE/wide-VA read-only safe mode (2 header reads + timing; skips all\n  destructive scratch writes/latency loops); non-MTE 24A435 keeps full selftest.\n- Re-uploaded correct v1.1",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.1.3/lara-f2.ipa",
-          "size": 14460744,
+          "localizedDescription": "# v2.0.3-terminus — hybrid smart port (audit 190)\r\n\r\nOff-main prerelease on `terminus-only` (main/release untouched).\r\n\r\n## What changed\r\n\r\n### 39-bit classic path restored (lara main v1.1.3 proven primitive)\r\n- Restored F2 sel0/23-op templates + profile-driven socket carrier + H12/H13\r\n  clone transport (`f2leak_tpl*.hwx`, `leak23*.hwx`, `terminus_backend.*`).\r\n- Clone architecture is profile-driven (`clone_architecture` preferred, subtype\r\n  fallback); direct remains preferred when available.\r",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.3-terminus/lara-f2.ipa",
+          "size": 15665715,
           "minOSVersion": "15.0"
         }
       ],
