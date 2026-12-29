@@ -136,12 +136,12 @@
       "tintColor": "#6366F1",
       "versions": [
         {
-          "version": "0.2.6",
-          "buildVersion": "v0.2.6",
-          "date": "2026-12-20",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOG_ZH-CN.md)\n\n### Switch Operation & Verification Guide (PDF)\n\n- **English**: [`Facet_Switches_Verification_Guide_EN.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mo",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-          "size": 2621336,
+          "version": "0.4.0",
+          "buildVersion": "v0.4.0",
+          "date": "2026-12-29",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.0/CHANGELOG_ZH-CN.md)\n\n## [0.4.0] - 2026-12-29\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Real App Icon** (Tools → Real App Icon): replace an app's actual Home Screen icon, with separate **light and dark** icons — set a dark icon even for apps that don't ship one. Automatic backup and one-tap restore. Apps that use the new iOS 26 layered icon are detected and flagged as possibly unsupported.\n- **WeType (微信输入法) Skin** (Tools → W",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.0/Facet_0.4.0.ipa",
+          "size": 3953348,
           "minOSVersion": "15.0"
         }
       ],
@@ -352,12 +352,12 @@
       "tintColor": "#22C55E",
       "versions": [
         {
-          "version": "1.4.3",
-          "buildVersion": "v1.4.3",
-          "date": "2026-12-28",
-          "localizedDescription": "# 运营商 5GA 助手 v1.4.3 (build 17)\n\n> 本版基于 `v1.4.2` 全面焕新原生玻璃质感 UI 与自动深色模式，修复写入等待阶段「6/6 卡住」与进度条跳变，动态适配未来 iOS Overlay 版本，并新增二级强力重置、旧自动快照清理与安装包自检。**推荐直接同包名覆盖升级**（纯未签名，请用自己的 Apple ID 自签）。\n\n### 本次更新\n\n#### 视觉与交互焕新\n- **原生玻璃质感 UI 与自动深色模式**：解除浅色锁定，自动适配系统深浅色；主界面、赞赏页、日志页统一铺设纯 UIKit 环境光晕毛玻璃底与高光细边磨砂卡片，搭配原生胶囊按钮、SF Symbols 图标、触觉反馈、原生 `UIMenu`（含 PLMN 归属域二级菜单）及半屏赞赏弹层（深色模式下二维码保持纯白底确保扫码正常）。零新增系统框架、零图片资源膨胀，UI 改版较 `v1.4.3` 初版仅增约 6 KB。\n- **修复顶栏大标题重叠**：恢复滚动视图与导航栏的 `setContentScrollView:forEdge:` 及安全区联动，大标题留白与滚动收起过渡正常。\n\n##",
-          "downloadURL": "https://github.com/biglod/iphone18promax5ga/releases/download/v1.4.3/Operator5GA_1.4.3_b17_unsigned.ipa",
-          "size": 613722,
+          "version": "1.4.5",
+          "buildVersion": "v1.4.5",
+          "date": "2026-12-29",
+          "localizedDescription": "# 运营商 5GA 助手 v1.4.5 (build 18)\n\n> 本版为相对于 `v1.4.3 (build 17)` 的**重大视觉与架构升级**：正式切换 **`macos-26` + Xcode 26.6 + `iPhoneOS26.5.sdk`** 编译，解锁真正的 iOS 26/27 **Liquid Glass** 原生液态玻璃质感；全部二级界面、图标与启动页全面焕新；同时完成源码模块化拆分、日志性能修复与声明清理。**同包名（`com.cbn5g.helper.orbitb7636514`）可直接覆盖升级，原备份不丢。**\n\n---\n\n### 相对 `v1.4.3 (build 17)` 的完整更新报告\n\n#### 1. 真 Liquid Glass 与全界面焕新\n- **切换 `iPhoneOS26.5.sdk` 原生液态玻璃**：此前 `v1.4.3` 受限于 Linux `iPhoneOS16.5.sdk`，仅系统弹窗/菜单呈现液态玻璃；本版由 Xcode 26.6 编译（`minos 15.0` / `sdk 26.5`），全面启用原生悬浮折射胶囊导航栏，并通过",
+          "downloadURL": "https://github.com/biglod/iphone18promax5ga/releases/download/v1.4.5/Operator5GA_1.4.5_b18_sdk26.5_unsigned.ipa",
+          "size": 1126245,
           "minOSVersion": "15.0"
         }
       ],
