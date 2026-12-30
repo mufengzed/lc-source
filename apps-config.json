@@ -175,5 +175,16 @@
     "iconURL": "https://github.com/kolbicz.png",
     "tintColor": "#10B981",
     "assetPattern": ".ipa"
+  },
+  {
+    "repo": "linkzenic/Shipwright-Ports",
+    "name": "Ship of Harkinian 时之笛",
+    "bundleIdentifier": "com.shipofharkinian.ios",
+    "developerName": "Linkzenic / Harbour Masters",
+    "subtitle": "塞尔达时之笛移植版",
+    "localizedDescription": "时之笛原生移植，触屏布局+手柄支持。需自备ROM导入，无游戏数据。",
+    "iconURL": "https://linkzenic.github.io/Shipwright-Ports/icon.png",
+    "tintColor": "#2E7D32",
+    "assetPattern": "iOS-unsigned.ipa"
   }
 ]
