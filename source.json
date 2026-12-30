@@ -377,11 +377,11 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "beta-6",
+          "buildVersion": "beta-7",
           "date": "2026-12-29",
-          "localizedDescription": "# Cyanide Terminus — Beta 6\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates and Lock Screen Duration, stay on until you undo them. Back up anything important first.\n\nBeta 6 brings tweaks to the iPhone 16 family and the iPhone 15 Pro Max on iOS 27.2.1, and to a first iPad, the iPad Air 5. iPad Dock works on iOS 27, the iPad gets its own landsca",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-6/Cyanide-2.0.8-beta6.ipa",
-          "size": 7976119,
+          "localizedDescription": "# Cyanide Terminus — Beta 7\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 7 brings live tweaks, CarPlay without Siri, Powercuff and App Decrypt to iOS 27. Carrier Alias is new, Double-Tap to Lock should keep working after you install apps, an",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-7/Cyanide-2.0.9-beta7.ipa",
+          "size": 7961073,
           "minOSVersion": "15.0"
         }
       ],
