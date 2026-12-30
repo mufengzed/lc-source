@@ -136,12 +136,12 @@
       "tintColor": "#6366F1",
       "versions": [
         {
-          "version": "0.4.5",
-          "buildVersion": "v0.4.5",
-          "date": "2026-12-29",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.\n\n",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-          "size": 4176267,
+          "version": "0.4.8",
+          "buildVersion": "v0.4.8",
+          "date": "2026-12-30",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some symbols showing up blank after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分符号显示为空白的问题。\n",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+          "size": 4244344,
           "minOSVersion": "15.0"
         }
       ],
@@ -232,12 +232,12 @@
       "tintColor": "#EC4899",
       "versions": [
         {
-          "version": "1.0.16",
-          "buildVersion": "v1.0.16",
+          "version": "1.0.17",
+          "buildVersion": "v1.0.17",
           "date": "2026-12-30",
-          "localizedDescription": "You now see one page that shows the bug button: tell us what is broken or what you miss.\nIt shows one time, after your first start or after this update.\nLeave your email, and we will respond to you within 24 hours.\n\nkneecap 1.0.16, built from commit 8ec54b40603875f65a5f55e34fa243e8489c4d28 (signin-gate).\n\n- `kneecap-1.0.16.apk`: the Android app. Open it on an Android phone to install it.\n- `kneecap-1.0.16.ipa`: the iPhone app file. It does not install by itself. Publik's Iris app installs it on ",
-          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.16/kneecap-1.0.16.ipa",
-          "size": 8585789,
+          "localizedDescription": "The preview is smoother. A film with 60 pictures per second now shows all of them.\nThe Stickers panel opens faster.\nWhen you close the editor during Play, the film and its sound stop.\nOn Android, the first tap on Play starts at once, and the preview is less work for the phone.\nOn Android, kneecap now gets its new versions by itself: a card on the first page says when one is ready. Install this version by hand one last time. You find \"Check for updates\" and \"Update automatically\" in Settings.\n\nkn",
+          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.17/kneecap-1.0.17.ipa",
+          "size": 8586418,
           "minOSVersion": "15.0"
         }
       ],
@@ -377,11 +377,11 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "beta-7",
-          "date": "2026-12-29",
-          "localizedDescription": "# Cyanide Terminus — Beta 7\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 7 brings live tweaks, CarPlay without Siri, Powercuff and App Decrypt to iOS 27. Carrier Alias is new, Double-Tap to Lock should keep working after you install apps, an",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-7/Cyanide-2.0.9-beta7.ipa",
-          "size": 7961073,
+          "buildVersion": "beta-9",
+          "date": "2026-12-30",
+          "localizedDescription": "# Cyanide Terminus — Beta 9\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 9 lets many more iPads try Cyanide in Experimental mode and should bring tweaks to the iPhone 12 models on iOS 27.0. It can also hide the home bar and replace the syste",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-layout-diag-unsigned.ipa",
+          "size": 8316536,
           "minOSVersion": "15.0"
         }
       ],
