@@ -355,9 +355,9 @@
           "version": "1.4.7",
           "buildVersion": "v1.4.7",
           "date": "2026-12-30",
-          "localizedDescription": "# 运营商 5GA 助手 v1.4.7 (build 20)\n\n> 相对于上一正式版本 **`v1.4.5 (build 18)`** 的重大可靠性与交互升级（包含未单独发版的 `v1.4.6` 全部重构）：新增**三档机型 / 基带分级适配**与主页一行机型识别胶囊、全面加固**备份恢复链路**、新增**一屏精简诊断摘要**与日志尾留滚动、重构**分类直达问题指南**，并通过 `actool` 无损瘦身使包体直接减小约 **156 KB**。**同包名（`com.cbn5g.helper.orbitb7636514`）可直接覆盖升级，原备份不丢。**\n\n---\n\n### 相对 `v1.4.5 (build 18)` 的完整更新报告\n\n#### 1. 三档机型 / 基带分级适配 + 主页机型识别胶囊\n- **新增三档分级策略**（同时校验 `hw.machine` 与现有 Overlay 板号 / `DerPriFileName` / `DerPriFileVersion`）：\n\n| 档位 | 涵盖机型（硬件代号） | 策略说明 |\n| --- | --- | --- |\n| **X8",
+          "localizedDescription": "# 运营商 5GA 助手 v1.4.7 (build 20)\n\n> [!IMPORTANT]\n> **2026-12-30 16:40 紧急热更新（同版本号 `1.4.7 / build 20` 原地替换）**：修复部分搭载旧运营商包（如 `72.0.1`）的美版 **`iPhone 18 Pro Max`（`iPhone19,3`）** 及 `iPhone 17` 系列（`iPhone18,x`）被误降级为「老高通兼容模式」的问题。已下载旧版 `v1.4.7` 的美版 18 PM 用户请重新下载覆盖安装。\n\n> 相对于上一正式版本 **`v1.4.5 (build 18)`** 的重大可靠性与交互升级（包含未单独发版的 `v1.4.6` 全部重构）：新增**三档机型 / 基带分级适配**与主页一行机型识别胶囊、全面加固**备份恢复链路**、新增**一屏精简诊断摘要**与日志尾留滚动、重构**分类直达问题指南**，并通过 `actool` 无损瘦身使包体直接减小约 **156 KB**。**同包名（`com.cbn5g.helper.orbitb7636514`）可直接覆盖升级，原备份",
           "downloadURL": "https://github.com/biglod/iphone18promax5ga/releases/download/v1.4.7/Operator5GA_1.4.7_b20_sdk26.5_unsigned.ipa",
-          "size": 966715,
+          "size": 966899,
           "minOSVersion": "15.0"
         }
       ],
@@ -382,6 +382,30 @@
           "localizedDescription": "# Cyanide Terminus — Beta 7\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 7 brings live tweaks, CarPlay without Siri, Powercuff and App Decrypt to iOS 27. Carrier Alias is new, Double-Tap to Lock should keep working after you install apps, an",
           "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-7/Cyanide-2.0.9-beta7.ipa",
           "size": 7961073,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Ship of Harkinian 时之笛",
+      "bundleIdentifier": "com.shipofharkinian.ios",
+      "developerName": "Linkzenic / Harbour Masters",
+      "subtitle": "塞尔达时之笛移植版",
+      "localizedDescription": "时之笛原生移植，触屏布局+手柄支持。需自备ROM导入，无游戏数据。",
+      "iconURL": "https://linkzenic.github.io/Shipwright-Ports/icon.png",
+      "tintColor": "#2E7D32",
+      "versions": [
+        {
+          "version": "9.3.3",
+          "buildVersion": "v9.3.3-ports.6",
+          "date": "2026-12-29",
+          "localizedDescription": "### Android, iOS, and tvOS\n\n- Improves the settings menu layout, keeping tabs visible without scrolling.\n- Improves settings search, allowing settings to be adjusted directly from search results.\n- Organizes Randomizer settings into five tabs, with filters for modified settings, tracker toggles, and confirmation before randomizing all settings.\n- Moves **Controller HUD** to Video alongside **HUD & Alerts**, which now includes a Timers section.\n- Displays the current resolution when adjusting Int",
+          "downloadURL": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.3-ports.6/Ship-of-Harkinian-9.3.3-ports.6-iOS-unsigned.ipa",
+          "size": 40362220,
           "minOSVersion": "15.0"
         }
       ],
