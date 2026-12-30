@@ -232,12 +232,12 @@
       "tintColor": "#EC4899",
       "versions": [
         {
-          "version": "1.0.15",
-          "buildVersion": "v1.0.15",
-          "date": "2026-12-29",
-          "localizedDescription": "Kneecap 1.0.15\n\n- The preview shows every frame now. Before, it could keep an old picture, for example at speed 3x.\n- Films that you pick together go one after the other, with no black gap. Before, they went on top of each other, and the preview became slow.\n- The Projects page opens much faster when you have many projects.\n\nkneecap 1.0.15, built from commit dbba9152f6eb657e231cddfd5d43220068d2bd0a (signin-gate).\n\n- `kneecap-1.0.15.apk`: the Android app. Open it on an Android phone to install it",
-          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.15/kneecap-1.0.15.ipa",
-          "size": 8583005,
+          "version": "1.0.16",
+          "buildVersion": "v1.0.16",
+          "date": "2026-12-30",
+          "localizedDescription": "You now see one page that shows the bug button: tell us what is broken or what you miss.\nIt shows one time, after your first start or after this update.\nLeave your email, and we will respond to you within 24 hours.\n\nkneecap 1.0.16, built from commit 8ec54b40603875f65a5f55e34fa243e8489c4d28 (signin-gate).\n\n- `kneecap-1.0.16.apk`: the Android app. Open it on an Android phone to install it.\n- `kneecap-1.0.16.ipa`: the iPhone app file. It does not install by itself. Publik's Iris app installs it on ",
+          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.16/kneecap-1.0.16.ipa",
+          "size": 8585789,
           "minOSVersion": "15.0"
         }
       ],
@@ -352,12 +352,12 @@
       "tintColor": "#22C55E",
       "versions": [
         {
-          "version": "1.4.5",
-          "buildVersion": "v1.4.5",
-          "date": "2026-12-29",
-          "localizedDescription": "# 运营商 5GA 助手 v1.4.5 (build 18)\n\n> 本版为相对于 `v1.4.3 (build 17)` 的**重大视觉与架构升级**：正式切换 **`macos-26` + Xcode 26.6 + `iPhoneOS26.5.sdk`** 编译，解锁真正的 iOS 26/27 **Liquid Glass** 原生液态玻璃质感；全部二级界面、图标与启动页全面焕新；同时完成源码模块化拆分、日志性能修复与声明清理。**同包名（`com.cbn5g.helper.orbitb7636514`）可直接覆盖升级，原备份不丢。**\n\n---\n\n### 相对 `v1.4.3 (build 17)` 的完整更新报告\n\n#### 1. 真 Liquid Glass 与全界面焕新\n- **切换 `iPhoneOS26.5.sdk` 原生液态玻璃**：此前 `v1.4.3` 受限于 Linux `iPhoneOS16.5.sdk`，仅系统弹窗/菜单呈现液态玻璃；本版由 Xcode 26.6 编译（`minos 15.0` / `sdk 26.5`），全面启用原生悬浮折射胶囊导航栏，并通过",
-          "downloadURL": "https://github.com/biglod/iphone18promax5ga/releases/download/v1.4.5/Operator5GA_1.4.5_b18_sdk26.5_unsigned.ipa",
-          "size": 1126245,
+          "version": "1.4.7",
+          "buildVersion": "v1.4.7",
+          "date": "2026-12-30",
+          "localizedDescription": "# 运营商 5GA 助手 v1.4.7 (build 20)\n\n> 相对于上一正式版本 **`v1.4.5 (build 18)`** 的重大可靠性与交互升级（包含未单独发版的 `v1.4.6` 全部重构）：新增**三档机型 / 基带分级适配**与主页一行机型识别胶囊、全面加固**备份恢复链路**、新增**一屏精简诊断摘要**与日志尾留滚动、重构**分类直达问题指南**，并通过 `actool` 无损瘦身使包体直接减小约 **156 KB**。**同包名（`com.cbn5g.helper.orbitb7636514`）可直接覆盖升级，原备份不丢。**\n\n---\n\n### 相对 `v1.4.5 (build 18)` 的完整更新报告\n\n#### 1. 三档机型 / 基带分级适配 + 主页机型识别胶囊\n- **新增三档分级策略**（同时校验 `hw.machine` 与现有 Overlay 板号 / `DerPriFileName` / `DerPriFileVersion`）：\n\n| 档位 | 涵盖机型（硬件代号） | 策略说明 |\n| --- | --- | --- |\n| **X8",
+          "downloadURL": "https://github.com/biglod/iphone18promax5ga/releases/download/v1.4.7/Operator5GA_1.4.7_b20_sdk26.5_unsigned.ipa",
+          "size": 966715,
           "minOSVersion": "15.0"
         }
       ],
