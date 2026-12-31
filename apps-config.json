@@ -208,5 +208,16 @@
     "iconURL": "https://github.com/34306.png",
     "tintColor": "#8B5CF6",
     "assetPattern": ".ipa"
+  },
+  {
+    "repo": "barismd/BariStore",
+    "name": "BariStore",
+    "bundleIdentifier": "com.barismd.BariStore",
+    "developerName": "barismd",
+    "subtitle": "免电脑ID签应用商店",
+    "localizedDescription": "免费Apple ID安装刷新侧载应用，支持流量续签、JIT、LiveContainer，iOS27+。",
+    "iconURL": "https://github.com/barismd.png",
+    "tintColor": "#0EA5E9",
+    "assetPattern": ".ipa"
   }
 ]
