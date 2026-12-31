@@ -352,12 +352,12 @@
       "tintColor": "#22C55E",
       "versions": [
         {
-          "version": "1.4.7",
-          "buildVersion": "v1.4.7",
-          "date": "2026-12-30",
-          "localizedDescription": "# 运营商 5GA 助手 v1.4.7 (build 20)\n\n> [!IMPORTANT]\n> **2026-12-30 16:40 紧急热更新（同版本号 `1.4.7 / build 20` 原地替换）**：修复部分搭载旧运营商包（如 `72.0.1`）的美版 **`iPhone 18 Pro Max`（`iPhone19,3`）** 及 `iPhone 17` 系列（`iPhone18,x`）被误降级为「老高通兼容模式」的问题。已下载旧版 `v1.4.7` 的美版 18 PM 用户请重新下载覆盖安装。\n\n> 相对于上一正式版本 **`v1.4.5 (build 18)`** 的重大可靠性与交互升级（包含未单独发版的 `v1.4.6` 全部重构）：新增**三档机型 / 基带分级适配**与主页一行机型识别胶囊、全面加固**备份恢复链路**、新增**一屏精简诊断摘要**与日志尾留滚动、重构**分类直达问题指南**，并通过 `actool` 无损瘦身使包体直接减小约 **156 KB**。**同包名（`com.cbn5g.helper.orbitb7636514`）可直接覆盖升级，原备份",
-          "downloadURL": "https://github.com/biglod/iphone18promax5ga/releases/download/v1.4.7/Operator5GA_1.4.7_b20_sdk26.5_unsigned.ipa",
-          "size": 966899,
+          "version": "1.5.0",
+          "buildVersion": "v1.5.0",
+          "date": "2026-12-31",
+          "localizedDescription": "## 运营商5GA助手 v1.5.0 (build 22)\n\n相对 **`v1.4.7 (build 20)`** 的重大里程碑更新（完整包含未单独发版的 `1.4.8` 全部改动）：整合社区 **PR #8**、**PR #5**、**Singtel 新加坡适配** 与 **`taotao5/CarrierSA`** 核心思路，重构主页分组式液态玻璃 UI，开放老高通 `14/15/16` 兼容/全量可选，并完成三轮源码安全与稳定性审计收口。\n\n---\n\n### 一、新运营商与漫游能力\n- **港澳漫游 5G SA（`hkroam` · CMHK `45412` / CTM `455xx` 等）**\n  - 不额外打包 `.der.pri`，原地保留原卡 VoLTE / IMS / APN，动态解析系统自带 `NonPublicNetwork.bundle/*.der.pri`（优先按板号匹配，缺失/不可读则安全报错中止）。\n  - 漫游模式下默认写入 `AllowSAOnWiFiAssociation = YES`（仅作 `SA on Wi-Fi` 前置开关）。\n- **Singt",
+          "downloadURL": "https://github.com/biglod/iphone18promax5ga/releases/download/v1.5.0/Operator5GA_1.5.0_b22_sdk26.5_unsigned.ipa",
+          "size": 1024454,
           "minOSVersion": "15.0"
         }
       ],
