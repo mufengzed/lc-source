@@ -112,12 +112,12 @@
       "tintColor": "#07C160",
       "versions": [
         {
-          "version": "2.0.5",
-          "buildVersion": "v2.0.5",
-          "date": "2026-12-16",
-          "localizedDescription": "- 修复：显式声明非空 `UILaunchScreen` 与 `UIApplicationSceneManifest`，防止部分签名工具重签后偶发全面屏上下黑边问题\n\n",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
-          "size": 1152643,
+          "version": "2.0.6",
+          "buildVersion": "v2.0.6",
+          "date": "2026-12-31",
+          "localizedDescription": "- 新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响\n- 说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复\n\n",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+          "size": 1164982,
           "minOSVersion": "15.0"
         }
       ],
@@ -136,12 +136,12 @@
       "tintColor": "#6366F1",
       "versions": [
         {
-          "version": "0.4.9",
-          "buildVersion": "v0.4.9",
+          "version": "0.4.12",
+          "buildVersion": "v0.4.12",
           "date": "2026-12-31",
-          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some characters overlapping after applying a font.\n- Fixed some characters showing up as boxes after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分字符重叠的问题。\n- 修复应用字体后部分字符显示为方框的问题。\n",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
-          "size": 4244297,
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the time colon overlapping the digits next to it with some fonts.\n- Fixed letters, digits, punctuation and Japanese kana sitting slightly off to one side after applying a font.\n- Fixed character size and line spacing adjustments having no effect on English, digits and Japanese.\n\n### Added\n\n- Added a Chinese punctuation spacing adjustment.\n\n---\n\n支持 iOS/iPadOS 27.0–27.2.1。\n\n### 修复\n\n- 修复部分字体的时间冒号与旁边数字重叠的问题。\n- 修复应用字体后英文、数字、标点和日文假名左右位置略有偏移的问题。\n- 修复",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+          "size": 4251661,
           "minOSVersion": "15.0"
         }
       ],
@@ -232,12 +232,12 @@
       "tintColor": "#EC4899",
       "versions": [
         {
-          "version": "1.0.17",
-          "buildVersion": "v1.0.17",
-          "date": "2026-12-30",
-          "localizedDescription": "The preview is smoother. A film with 60 pictures per second now shows all of them.\nThe Stickers panel opens faster.\nWhen you close the editor during Play, the film and its sound stop.\nOn Android, the first tap on Play starts at once, and the preview is less work for the phone.\nOn Android, kneecap now gets its new versions by itself: a card on the first page says when one is ready. Install this version by hand one last time. You find \"Check for updates\" and \"Update automatically\" in Settings.\n\nkn",
-          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.17/kneecap-1.0.17.ipa",
-          "size": 8586418,
+          "version": "1.0.19",
+          "buildVersion": "v1.0.19",
+          "date": "2026-12-31",
+          "localizedDescription": "\"New project\" opens your photos at once. Choose photos and videos, and the project opens with them. Cancel brings you back to your projects, and no empty project stays.\nOn the iPhone you can now cancel an import, also when a video still comes from iCloud. Nothing half-made stays.\nWhile a photo or video comes in, you see its name, or \"video (0:12)\" when the iPhone gives no name. The long random names are gone.\nOn the iPhone, kneecap clears old copies one time. Older versions left copies of photos",
+          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.19/kneecap-1.0.19.ipa",
+          "size": 8605199,
           "minOSVersion": "15.0"
         }
       ],
@@ -448,12 +448,12 @@
       "tintColor": "#8B5CF6",
       "versions": [
         {
-          "version": "2.0",
-          "buildVersion": "2.0",
+          "version": "2.1.2",
+          "buildVersion": "2.1.2",
           "date": "2026-12-31",
-          "localizedDescription": "- Tweaks inside apps: tap Inject on the Log tab, then choose the app in the Apps tab and tap Inject there. It lasts until the app is closed\n- Included: Facebook Plus Lite, YouTube Lite, X Lite and TikTok Lite (no ads)\n- The injection no longer freezes and reboots the phone when iOS asks for the CPU time of jinsb at the wrong moment. Earlier versions can do that, please update\n- The log no longer fills up with the same line, and starts again at 4 MB (#65)\n\nDo not close jinsb while it is injecting",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0/jinsb.ipa",
-          "size": 3742502,
+          "localizedDescription": "- ClipLog: copying in an app could freeze the keyboard and restart SpringBoard. Fixed.\n- ClipLog: iOS may ask \"Allow Paste\" when you copy in an app; the copy is only saved if you allow it.\n- The log says when jinsb runs inside another app (LiveContainer), which does not work.\n\nTested on an iPhone Duo: injection, copying from an app (no freeze, iOS asks), text history. Not tested: saving after \"Allow Paste\", other devices.\n\nUnsigned, sign it with your own tool.\n",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.1.2/jinsb.ipa",
+          "size": 3830075,
           "minOSVersion": "15.0"
         }
       ],
