@@ -380,8 +380,8 @@
           "buildVersion": "beta-9",
           "date": "2026-12-30",
           "localizedDescription": "# Cyanide Terminus — Beta 9\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 9 lets many more iPads try Cyanide in Experimental mode and should bring tweaks to the iPhone 12 models on iOS 27.0. It can also hide the home bar and replace the syste",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-layout-diag-unsigned.ipa",
-          "size": 8316536,
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-h12-redirect-unsigned.ipa",
+          "size": 8383492,
           "minOSVersion": "15.0"
         }
       ],
