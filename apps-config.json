@@ -219,5 +219,16 @@
     "iconURL": "https://github.com/barismd.png",
     "tintColor": "#0EA5E9",
     "assetPattern": ".ipa"
+  },
+  {
+    "repo": "QuinnTangO/3106",
+    "name": "3106",
+    "bundleIdentifier": "com.qingtang.3106",
+    "developerName": "QuinnTangO",
+    "subtitle": "容器管理清理壁纸主题",
+    "localizedDescription": "无越狱容器管理：应用数据、补丁、清理、壁纸与拨号主题。签名需保留App Group，勿动MobileGestalt。",
+    "iconURL": "https://github.com/QuinnTangO.png",
+    "tintColor": "#6366F1",
+    "assetPattern": ".ipa"
   }
 ]
