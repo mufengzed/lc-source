@@ -439,6 +439,30 @@
       }
     },
     {
+      "name": "jinsb",
+      "bundleIdentifier": "com.34306.jinsb",
+      "developerName": "34306",
+      "subtitle": "iOS27桌面插件合集",
+      "localizedDescription": "SpringBoard插件注入：网速、悬浮窗、布局、隐藏标签等。不能在LiveContainer里用，须原生签名保留arm64e，装前备份。",
+      "iconURL": "https://github.com/34306.png",
+      "tintColor": "#8B5CF6",
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "2.0",
+          "date": "2026-12-31",
+          "localizedDescription": "- Tweaks inside apps: tap Inject on the Log tab, then choose the app in the Apps tab and tap Inject there. It lasts until the app is closed\n- Included: Facebook Plus Lite, YouTube Lite, X Lite and TikTok Lite (no ads)\n- The injection no longer freezes and reboots the phone when iOS asks for the CPU time of jinsb at the wrong moment. Earlier versions can do that, please update\n- The log no longer fills up with the same line, and starts again at 4 MB (#65)\n\nDo not close jinsb while it is injecting",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0/jinsb.ipa",
+          "size": 3742502,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "LockIPCC27",
       "bundleIdentifier": "com.fengqing.lockipcc27",
       "developerName": "fengqing",
