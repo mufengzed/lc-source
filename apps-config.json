@@ -186,5 +186,16 @@
     "iconURL": "https://linkzenic.github.io/Shipwright-Ports/icon.png",
     "tintColor": "#2E7D32",
     "assetPattern": "iOS-unsigned.ipa"
+  },
+  {
+    "repo": "GeekerwanLab/GLaDiOS",
+    "name": "GLaDiOS",
+    "bundleIdentifier": "com.willfaust.madeora",
+    "developerName": "GeekerwanLab",
+    "subtitle": "iPhone玩Steam电脑游戏",
+    "localizedDescription": "极客湾制作，Steam库Windows游戏本机运行，需iOS18+、JIT助手需26+，建议原生签名安装。",
+    "iconURL": "https://github.com/GeekerwanLab.png",
+    "tintColor": "#F59E0B",
+    "assetPattern": ".ipa"
   }
 ]
