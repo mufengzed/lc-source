@@ -232,12 +232,12 @@
       "tintColor": "#EC4899",
       "versions": [
         {
-          "version": "1.0.19",
-          "buildVersion": "v1.0.19",
+          "version": "1.0.20",
+          "buildVersion": "v1.0.20",
           "date": "2026-12-31",
-          "localizedDescription": "\"New project\" opens your photos at once. Choose photos and videos, and the project opens with them. Cancel brings you back to your projects, and no empty project stays.\nOn the iPhone you can now cancel an import, also when a video still comes from iCloud. Nothing half-made stays.\nWhile a photo or video comes in, you see its name, or \"video (0:12)\" when the iPhone gives no name. The long random names are gone.\nOn the iPhone, kneecap clears old copies one time. Older versions left copies of photos",
-          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.19/kneecap-1.0.19.ipa",
-          "size": 8605199,
+          "localizedDescription": "\"+\" puts new photos and videos into the row of your clips, at the cut nearest to the play line. The later clips move to the right. With the line at the end, they go to the end. Before, they came as a layer on top of your video. The Overlay button still puts them on top.\nTexts, captions and sounds keep their time when you add a clip before them.\nOne Undo takes a whole import back, also when you chose many photos.\nTransitions stay when you close a project and open it again. Before, they were gone.",
+          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.20/kneecap-1.0.20.ipa",
+          "size": 8607591,
           "minOSVersion": "15.0"
         }
       ],
@@ -377,11 +377,11 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "beta-9",
-          "date": "2026-12-30",
-          "localizedDescription": "# Cyanide Terminus — Beta 9\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 9 lets many more iPads try Cyanide in Experimental mode and should bring tweaks to the iPhone 12 models on iOS 27.0. It can also hide the home bar and replace the syste",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-h12-redirect-unsigned.ipa",
-          "size": 8383492,
+          "buildVersion": "beta-10",
+          "date": "2026-12-31",
+          "localizedDescription": "# Cyanide Terminus — Beta 10\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 10 adds Circle Icons and lets almost every iPad with iOS 27 try Cyanide in Experimental mode. SnowBoard Lite now sets its icons once instead of running all the time. S",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10/Cyanide-2.0.12-beta10.ipa",
+          "size": 8393544,
           "minOSVersion": "15.0"
         }
       ],
@@ -424,12 +424,12 @@
       "tintColor": "#F59E0B",
       "versions": [
         {
-          "version": "0.6.0",
-          "buildVersion": "v0.6.0",
+          "version": "0.7.0",
+          "buildVersion": "v0.7.0",
           "date": "2026-12-31",
-          "localizedDescription": "## GLaDiOS v0.6.0 (`1023-gladios07`)\n\n[本次源码 · Source](https://github.com/GeekerwanLab/GLaDiOS/commit/b33aef80cb5c0de7c856a2d3c69c676a1f4c9ad0) · [23 个已合入的 PR · Merged PRs](https://github.com/GeekerwanLab/GLaDiOS/compare/v0.5.0...v0.6.0) · [完整更新日志 · Changelog](https://github.com/GeekerwanLab/GLaDiOS/blob/v0.6.0/CHANGELOG.md)\n\n### 下载与更新 · Downloads and upgrades\n\n需要 iOS 或 iPadOS 18 及以上版本，内置 JIT 助手需要 26 及以上版本。下载对应平台的文件，用本版 [`SHA256SUMS`](https://github.com/GeekerwanLab/GLaDiOS/releases/download/v0.6",
-          "downloadURL": "https://github.com/GeekerwanLab/GLaDiOS/releases/download/v0.6.0/GLaDiOS-1023-gladios07.ipa",
-          "size": 318008863,
+          "localizedDescription": "## GLaDiOS v0.7.0 (`1023-gladios08`)\n\n[本次源码 · Source](https://github.com/GeekerwanLab/GLaDiOS/commit/318fb0da1c272b3d53639ecc899e0b7845abf5fa) · [9 个已合入的 PR · Merged PRs](https://github.com/GeekerwanLab/GLaDiOS/compare/v0.6.0...v0.7.0) · [完整更新日志 · Changelog](https://github.com/GeekerwanLab/GLaDiOS/blob/v0.7.0/CHANGELOG.md)\n\n### 下载与更新 · Downloads and upgrades\n\n需要 iOS 或 iPadOS 18 及以上版本，内置 JIT 助手需要 26 及以上版本。下载对应平台的文件，用本版 [`SHA256SUMS`](https://github.com/GeekerwanLab/GLaDiOS/releases/download/v0.7.",
+          "downloadURL": "https://github.com/GeekerwanLab/GLaDiOS/releases/download/v0.7.0/GLaDiOS-1023-gladios08.ipa",
+          "size": 318135830,
           "minOSVersion": "15.0"
         }
       ],
@@ -448,12 +448,12 @@
       "tintColor": "#8B5CF6",
       "versions": [
         {
-          "version": "2.2",
-          "buildVersion": "2.2",
+          "version": "2.3.0",
+          "buildVersion": "2.3.0",
           "date": "2026-12-31",
-          "localizedDescription": "- Fixed: injection failed with \"no process layout for this kernel\" after iOS had emptied the app's caches. The kernelcache is now downloaded again.\n- New: \"Inject\" action for the Shortcuts app, it starts the tweaks without opening jinsb.\n- New: inject on launch and return to the Home Screen (gear on the Log tab, both off by default). Thanks to @Jond-ie.\n- Atria: switches for the welcome text and the weather icon.\n\nTested on an iPhone Duo: injection with emptied caches, injection in the backgroun",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2/jinsb.ipa",
-          "size": 3708668,
+          "localizedDescription": "**New tweaks** (off by default: turn them on in the Tweaks tab, then Inject)\n\n- **KeyboardStyle**: black keyboard, or a picture or colour behind the keys, in all apps. Put pictures into `jinsb/Keyboard` in the Files app.\n- **Fonts**: another font for SpringBoard, no system file is changed. Pick one that iOS has, or put a ttf / otf into `jinsb/Fonts` in the Files app.\n\nFonts changes labels on the lock screen, in notifications and in the status bar. Apps, message text in notifications, the big loc",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.0/jinsb.ipa",
+          "size": 3764248,
           "minOSVersion": "15.0"
         }
       ],
