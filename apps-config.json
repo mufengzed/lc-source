@@ -197,5 +197,16 @@
     "iconURL": "https://github.com/GeekerwanLab.png",
     "tintColor": "#F59E0B",
     "assetPattern": ".ipa"
+  },
+  {
+    "repo": "34306/jinsb",
+    "name": "jinsb",
+    "bundleIdentifier": "com.34306.jinsb",
+    "developerName": "34306",
+    "subtitle": "iOS27桌面插件合集",
+    "localizedDescription": "SpringBoard插件注入：网速、悬浮窗、布局、隐藏标签等。不能在LiveContainer里用，须原生签名保留arm64e，装前备份。",
+    "iconURL": "https://github.com/34306.png",
+    "tintColor": "#8B5CF6",
+    "assetPattern": ".ipa"
   }
 ]
