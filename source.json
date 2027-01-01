@@ -487,6 +487,30 @@
       }
     },
     {
+      "name": "WQManager",
+      "bundleIdentifier": "mumu.pduola.WQManager",
+      "developerName": "hseons",
+      "subtitle": "App数据备份与缓存清理",
+      "localizedDescription": "免越狱备份/恢复单个App数据、清理缓存。签名须保留App Group group.mumu.wqmanager，勿删App否则备份一起删。",
+      "iconURL": "https://github.com/hseons.png",
+      "tintColor": "#0EA5E9",
+      "versions": [
+        {
+          "version": "0.7.3",
+          "buildVersion": "v0.7.3",
+          "date": "2026-12-23",
+          "localizedDescription": "**WQManager 0.7.3 与 HDManager 0.7.3**\n\n- 备份和恢复校验无法创建目录枚举器时返回错误，不再把枚举失败当成空目录。\n- 恢复写入失败后，自动回滚前再次核对目标容器和 App 运行状态；若目标正在运行，或状态未知且用户未确认关闭，保留恢复日志和安全备份，待关闭 App 后再修复。\n- 读取目录和校验文件遇到权限错误时重试授权。\n- 完整查找后未找到名称库的结果缓存一天，手动刷新可立即重试；共享容器列表在后台解析名称，滚动时不再同步查库。\n\n**安装**\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.3.ipa` | WQManager 0.7.3（构建 13），ldid 签名，`mumu.pduola.WQManager`，App Group `group.mumu.wqmanager` |\n| `WQManager-0.7.3.ipa.sha256` | WQManager SHA-256 |\n| `WQManager-0.7.3-dSYM.zip` | WQManager 调试符号 |\n| `HDmana",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/WQManager-0.7.3.ipa",
+          "size": 1830324,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "LockIPCC27",
       "bundleIdentifier": "com.fengqing.lockipcc27",
       "developerName": "fengqing",
