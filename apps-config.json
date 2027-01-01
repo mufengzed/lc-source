@@ -230,5 +230,17 @@
     "iconURL": "https://github.com/QuinnTangO.png",
     "tintColor": "#6366F1",
     "assetPattern": ".ipa"
+  },
+  {
+    "repo": "hseons/WQManager",
+    "name": "WQManager",
+    "bundleIdentifier": "mumu.pduola.WQManager",
+    "developerName": "hseons",
+    "subtitle": "App数据备份与缓存清理",
+    "localizedDescription": "免越狱备份/恢复单个App数据、清理缓存。签名须保留App Group group.mumu.wqmanager，勿删App否则备份一起删。",
+    "iconURL": "https://github.com/hseons.png",
+    "tintColor": "#0EA5E9",
+    "assetPattern": ".ipa",
+    "assetExclude": "HDmanager"
   }
 ]
