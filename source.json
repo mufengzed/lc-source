@@ -232,12 +232,12 @@
       "tintColor": "#EC4899",
       "versions": [
         {
-          "version": "1.0.21",
-          "buildVersion": "v1.0.21",
-          "date": "2026-12-31",
-          "localizedDescription": "\"+\" before other clips: the texts, captions, sounds and layers of the later clips now move to the right together with their clips. Before, they stayed at their time and lay on the new clip. A song that starts before the new clip stays where it is.\nOne Undo takes the new clips away and puts everything back.\n\"Start with text\" now makes a tall video (9:16) for phones, with a text size that fits the width. The words show completely on the card on the Projects page. Before, the video was wide, and th",
-          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.21/kneecap-1.0.21.ipa",
-          "size": 8608292,
+          "version": "1.0.24",
+          "buildVersion": "v1.0.24",
+          "date": "2027-01-01",
+          "localizedDescription": "When you delete, trim or move a clip, its texts, captions, sounds and layers now go with it, and the ones on the later clips move too. One Undo takes it all back.\nMusic that goes to the end of the video now ends with the last clip, also with transitions. Music that you made longer on purpose stays.\niPhone: saving a video with a slow clip does not stop in the middle any more. If saving ever stops, it starts again one time by itself. Cancel ends it at once.\niPhone: a clip that plays faster has no ",
+          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.24/kneecap-1.0.24.ipa",
+          "size": 8640163,
           "minOSVersion": "15.0"
         }
       ],
@@ -448,12 +448,12 @@
       "tintColor": "#8B5CF6",
       "versions": [
         {
-          "version": "2.3.2",
-          "buildVersion": "2.3.2",
-          "date": "2026-12-31",
-          "localizedDescription": "- KeyboardStyle: fixed keys that did not type with the Picture and Colour looks (#109). The Black look was not affected.\n- KeyboardStyle: the picture also covers the row of suggestions.\n\nTested on iPhone Duo (iOS 27.1), cover display: typing works with Picture and Colour. Not tested: other iPhones, the inner display, the row of suggestions.\n",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
-          "size": 3764999,
+          "version": "2.4.0",
+          "buildVersion": "2.4.0",
+          "date": "2027-01-01",
+          "localizedDescription": "- 2nd, ClipLog, RealActionButton and Themes keep running after jinsb is closed, until the next respring (#107 by @ezzuldinSt).\n- MilkyWay: the keyboard works in a window, buttons and name are in line (keyboard method found by @not-nullptr, #116).\n- ClipLog: new switch to save only when the list is opened, for those who get the paste prompt at every copy.\n- Atria: icon names are hidden with the grid's own setting.\n- Sources: the same source can't be added twice, clearer note for a tweak that is o",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
+          "size": 3972490,
           "minOSVersion": "15.0"
         }
       ],
