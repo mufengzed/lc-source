@@ -232,12 +232,12 @@
       "tintColor": "#EC4899",
       "versions": [
         {
-          "version": "1.0.20",
-          "buildVersion": "v1.0.20",
+          "version": "1.0.21",
+          "buildVersion": "v1.0.21",
           "date": "2026-12-31",
-          "localizedDescription": "\"+\" puts new photos and videos into the row of your clips, at the cut nearest to the play line. The later clips move to the right. With the line at the end, they go to the end. Before, they came as a layer on top of your video. The Overlay button still puts them on top.\nTexts, captions and sounds keep their time when you add a clip before them.\nOne Undo takes a whole import back, also when you chose many photos.\nTransitions stay when you close a project and open it again. Before, they were gone.",
-          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.20/kneecap-1.0.20.ipa",
-          "size": 8607591,
+          "localizedDescription": "\"+\" before other clips: the texts, captions, sounds and layers of the later clips now move to the right together with their clips. Before, they stayed at their time and lay on the new clip. A song that starts before the new clip stays where it is.\nOne Undo takes the new clips away and puts everything back.\n\"Start with text\" now makes a tall video (9:16) for phones, with a text size that fits the width. The words show completely on the card on the Projects page. Before, the video was wide, and th",
+          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.21/kneecap-1.0.21.ipa",
+          "size": 8608292,
           "minOSVersion": "15.0"
         }
       ],
@@ -377,11 +377,11 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "beta-10",
+          "buildVersion": "beta-11",
           "date": "2026-12-31",
-          "localizedDescription": "# Cyanide Terminus — Beta 10\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 10 adds Circle Icons and lets almost every iPad with iOS 27 try Cyanide in Experimental mode. SnowBoard Lite now sets its icons once instead of running all the time. S",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10/Cyanide-2.0.12-beta10.ipa",
-          "size": 8393544,
+          "localizedDescription": "# Cyanide Terminus — Beta 11\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 11 can bring your icons back when a respring or restart has moved them. The new Disable Today View tweak removes the widgets page on the left, the iPad Dock and Hide P",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-11/Cyanide-2.0.13-beta11.ipa",
+          "size": 8439070,
           "minOSVersion": "15.0"
         }
       ],
@@ -424,12 +424,12 @@
       "tintColor": "#F59E0B",
       "versions": [
         {
-          "version": "0.7.0",
-          "buildVersion": "v0.7.0",
+          "version": "0.7.1",
+          "buildVersion": "v0.7.1",
           "date": "2026-12-31",
-          "localizedDescription": "## GLaDiOS v0.7.0 (`1023-gladios08`)\n\n[本次源码 · Source](https://github.com/GeekerwanLab/GLaDiOS/commit/318fb0da1c272b3d53639ecc899e0b7845abf5fa) · [9 个已合入的 PR · Merged PRs](https://github.com/GeekerwanLab/GLaDiOS/compare/v0.6.0...v0.7.0) · [完整更新日志 · Changelog](https://github.com/GeekerwanLab/GLaDiOS/blob/v0.7.0/CHANGELOG.md)\n\n### 下载与更新 · Downloads and upgrades\n\n需要 iOS 或 iPadOS 18 及以上版本，内置 JIT 助手需要 26 及以上版本。下载对应平台的文件，用本版 [`SHA256SUMS`](https://github.com/GeekerwanLab/GLaDiOS/releases/download/v0.7.",
-          "downloadURL": "https://github.com/GeekerwanLab/GLaDiOS/releases/download/v0.7.0/GLaDiOS-1023-gladios08.ipa",
-          "size": 318135830,
+          "localizedDescription": "## GLaDiOS v0.7.1 (`1023-gladios09`)\n\n[本次源码 · Source](https://github.com/GeekerwanLab/GLaDiOS/commit/d2202f10ab0d1f3036a3c48edb4d1e69cdac9b06) · [6 个已合入的 PR · Merged PRs](https://github.com/GeekerwanLab/GLaDiOS/compare/v0.7.0...v0.7.1) · [完整更新日志 · Changelog](https://github.com/GeekerwanLab/GLaDiOS/blob/v0.7.1/CHANGELOG.md)\n\n### 下载与更新 · Downloads and upgrades\n\n需要 iOS 或 iPadOS 18 及以上版本，内置 JIT 助手需要 26 及以上版本。下载对应平台的文件，用本版 [`SHA256SUMS`](https://github.com/GeekerwanLab/GLaDiOS/releases/download/v0.7.",
+          "downloadURL": "https://github.com/GeekerwanLab/GLaDiOS/releases/download/v0.7.1/GLaDiOS-1023-gladios09.ipa",
+          "size": 318239046,
           "minOSVersion": "15.0"
         }
       ],
@@ -448,12 +448,12 @@
       "tintColor": "#8B5CF6",
       "versions": [
         {
-          "version": "2.3.0",
-          "buildVersion": "2.3.0",
+          "version": "2.3.2",
+          "buildVersion": "2.3.2",
           "date": "2026-12-31",
-          "localizedDescription": "**New tweaks** (off by default: turn them on in the Tweaks tab, then Inject)\n\n- **KeyboardStyle**: black keyboard, or a picture or colour behind the keys, in all apps. Put pictures into `jinsb/Keyboard` in the Files app.\n- **Fonts**: another font for SpringBoard, no system file is changed. Pick one that iOS has, or put a ttf / otf into `jinsb/Fonts` in the Files app.\n\nFonts changes labels on the lock screen, in notifications and in the status bar. Apps, message text in notifications, the big loc",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.0/jinsb.ipa",
-          "size": 3764248,
+          "localizedDescription": "- KeyboardStyle: fixed keys that did not type with the Picture and Colour looks (#109). The Black look was not affected.\n- KeyboardStyle: the picture also covers the row of suggestions.\n\nTested on iPhone Duo (iOS 27.1), cover display: typing works with Picture and Colour. Not tested: other iPhones, the inner display, the row of suggestions.\n",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
+          "size": 3764999,
           "minOSVersion": "15.0"
         }
       ],
