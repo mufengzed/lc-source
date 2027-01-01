@@ -232,12 +232,12 @@
       "tintColor": "#EC4899",
       "versions": [
         {
-          "version": "1.0.25",
-          "buildVersion": "v1.0.25",
+          "version": "1.0.26",
+          "buildVersion": "v1.0.26",
           "date": "2027-01-01",
-          "localizedDescription": "When you cut the beginning of a clip, its texts, captions, stickers, layers and sounds now stay on the same picture. Before, they kept their time and landed on a later picture.\nWhat was only on the part you cut away goes with it. A sound that began there goes on at the right place.\nPull the beginning out again, and they move back with their picture. One Undo takes it all back.\nTitles and music over the whole video stay as they are. A song that starts at 0:00 keeps its beginning.\nWhen you split a",
-          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.25/kneecap-1.0.25.ipa",
-          "size": 8640999,
+          "localizedDescription": "If you cut a clip too short, drag the same edge back: the texts, captions, sounds and zoom that went away come back with it. This works until you make another change.\nDelete and Cut gaps now keep texts, captions, sounds and layers on the same picture. A sound on the part that goes away gets shorter too. One Undo takes it all back.\nWhen you split a clip before its first zoom keyframe, the first part keeps the zoom. When you split a clip or cut its gaps, the fade to the next clip stays between the",
+          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.26/kneecap-1.0.26.ipa",
+          "size": 8652342,
           "minOSVersion": "15.0"
         }
       ],
@@ -377,11 +377,11 @@
       "versions": [
         {
           "version": "1.0",
-          "buildVersion": "beta-11",
-          "date": "2026-12-31",
-          "localizedDescription": "# Cyanide Terminus — Beta 11\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 11 can bring your icons back when a respring or restart has moved them. The new Disable Today View tweak removes the widgets page on the left, the iPad Dock and Hide P",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-11/Cyanide-2.0.13-beta11.ipa",
-          "size": 8439070,
+          "buildVersion": "beta-12",
+          "date": "2027-01-01",
+          "localizedDescription": "# Cyanide Terminus — Beta 12\n\n> ⚠️ **Still an early beta.** On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 12 brings Control Center buttons that work without opening Cyanide, 120 Hz in apps and on the Home Screen, folders without glass, a Dock in your own color, and a rotat",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12/Cyanide-2.0.14-beta12.ipa",
+          "size": 8547986,
           "minOSVersion": "15.0"
         }
       ],
