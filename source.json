@@ -232,12 +232,12 @@
       "tintColor": "#EC4899",
       "versions": [
         {
-          "version": "1.0.24",
-          "buildVersion": "v1.0.24",
+          "version": "1.0.25",
+          "buildVersion": "v1.0.25",
           "date": "2027-01-01",
-          "localizedDescription": "When you delete, trim or move a clip, its texts, captions, sounds and layers now go with it, and the ones on the later clips move too. One Undo takes it all back.\nMusic that goes to the end of the video now ends with the last clip, also with transitions. Music that you made longer on purpose stays.\niPhone: saving a video with a slow clip does not stop in the middle any more. If saving ever stops, it starts again one time by itself. Cancel ends it at once.\niPhone: a clip that plays faster has no ",
-          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.24/kneecap-1.0.24.ipa",
-          "size": 8640163,
+          "localizedDescription": "When you cut the beginning of a clip, its texts, captions, stickers, layers and sounds now stay on the same picture. Before, they kept their time and landed on a later picture.\nWhat was only on the part you cut away goes with it. A sound that began there goes on at the right place.\nPull the beginning out again, and they move back with their picture. One Undo takes it all back.\nTitles and music over the whole video stay as they are. A song that starts at 0:00 keeps its beginning.\nWhen you split a",
+          "downloadURL": "https://github.com/Blueturboguy07/kneecap/releases/download/v1.0.25/kneecap-1.0.25.ipa",
+          "size": 8640999,
           "minOSVersion": "15.0"
         }
       ],
@@ -448,12 +448,12 @@
       "tintColor": "#8B5CF6",
       "versions": [
         {
-          "version": "2.4.0",
-          "buildVersion": "2.4.0",
+          "version": "2.6.0",
+          "buildVersion": "2.6.0",
           "date": "2027-01-01",
-          "localizedDescription": "- 2nd, ClipLog, RealActionButton and Themes keep running after jinsb is closed, until the next respring (#107 by @ezzuldinSt).\n- MilkyWay: the keyboard works in a window, buttons and name are in line (keyboard method found by @not-nullptr, #116).\n- ClipLog: new switch to save only when the list is opened, for those who get the paste prompt at every copy.\n- Atria: icon names are hidden with the grid's own setting.\n- Sources: the same source can't be added twice, clearer note for a tweak that is o",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
-          "size": 3972490,
+          "localizedDescription": "- Large sources work: a source list may now be up to 64 MB (8 MB before, sources with several hundred tweaks failed with \"the file is too large\").\n- Search: all sources, one source, and the installed tweaks. It looks at name, author, section and description.\n- Long lists load their icons in the background and read installed tweaks less often.\n- A source whose `repo.json` has a mistake now says what is wrong and where.\n\nTested on iPhone Duo, iOS 27.1: a source with 450 tweaks (160 KB and 23 MB li",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+          "size": 4102203,
           "minOSVersion": "15.0"
         }
       ],
