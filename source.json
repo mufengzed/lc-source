@@ -352,12 +352,12 @@
       "tintColor": "#22C55E",
       "versions": [
         {
-          "version": "1.5.0",
-          "buildVersion": "v1.5.0",
-          "date": "2026-12-31",
-          "localizedDescription": "## 运营商5GA助手 v1.5.0 (build 22)\n\n相对 **`v1.4.7 (build 20)`** 的重大里程碑更新（完整包含未单独发版的 `1.4.8` 全部改动）：整合社区 **PR #8**、**PR #5**、**Singtel 新加坡适配** 与 **`taotao5/CarrierSA`** 核心思路，重构主页分组式液态玻璃 UI，开放老高通 `14/15/16` 兼容/全量可选，并完成三轮源码安全与稳定性审计收口。\n\n---\n\n### 一、新运营商与漫游能力\n- **港澳漫游 5G SA（`hkroam` · CMHK `45412` / CTM `455xx` 等）**\n  - 不额外打包 `.der.pri`，原地保留原卡 VoLTE / IMS / APN，动态解析系统自带 `NonPublicNetwork.bundle/*.der.pri`（优先按板号匹配，缺失/不可读则安全报错中止）。\n  - 漫游模式下默认写入 `AllowSAOnWiFiAssociation = YES`（仅作 `SA on Wi-Fi` 前置开关）。\n- **Singt",
-          "downloadURL": "https://github.com/biglod/iphone18promax5ga/releases/download/v1.5.0/Operator5GA_1.5.0_b22_sdk26.5_unsigned.ipa",
-          "size": 1024454,
+          "version": "1.5.2",
+          "buildVersion": "v1.5.2",
+          "date": "2027-01-02",
+          "localizedDescription": "## 运营商5GA助手 v1.5.2 (build 24)\n\n相对 **`v1.5.0 (build 22)`** 的体验与界面全面升级（完整包含未单独发版的 `v1.5.1 (build 23)` 全部修复）：修复 `iPhone 18 Pro Max` 识别与误拦截、开放全机型模式自选、消除主/副软链误报提醒、重构原生 **2-Tab 极简底栏 + 全量 Liquid Glass 液态玻璃**，并落地无损打包瘦身。\n\n---\n\n### 一、机型识别修复与全机型模式自选（含 `v1.5.1` 全部改动）\n- **补齐 `iPhone19,7` 并区分美版 / 非美版**\n  - `iPhone19,3` 明确标注为 **`iPhone 18 Pro Max（美版）`**（高通 X80，推荐正常模式）；\n  - `iPhone19,7` 明确标注为 **`iPhone 18 Pro Max（非美版）`**（苹果 C2 基带，标红高危提示并推荐兼容模式）。\n- **解除 `iPhone19,3` 因非常规 PRI / 板号导致的硬拦截**\n  - 副卡、外卡、单张 eSIM 或卡贴包触发",
+          "downloadURL": "https://github.com/biglod/iphone18promax5ga/releases/download/v1.5.2/Operator5GA_1.5.2_b24_sdk26.5_unsigned.ipa",
+          "size": 1031258,
           "minOSVersion": "15.0"
         }
       ],
@@ -401,10 +401,10 @@
       "versions": [
         {
           "version": "9.3.3",
-          "buildVersion": "v9.3.3-ports.6",
-          "date": "2026-12-29",
-          "localizedDescription": "### Android, iOS, and tvOS\n\n- Improves the settings menu layout, keeping tabs visible without scrolling.\n- Improves settings search, allowing settings to be adjusted directly from search results.\n- Organizes Randomizer settings into five tabs, with filters for modified settings, tracker toggles, and confirmation before randomizing all settings.\n- Moves **Controller HUD** to Video alongside **HUD & Alerts**, which now includes a Timers section.\n- Displays the current resolution when adjusting Int",
-          "downloadURL": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.3-ports.6/Ship-of-Harkinian-9.3.3-ports.6-iOS-unsigned.ipa",
+          "buildVersion": "v9.3.3-ports.7",
+          "date": "2027-01-02",
+          "localizedDescription": "### Android\n\n- Fixes the gray screen and reduced game resolution when switching apps or waking the device.\n- Automatically repairs affected display layouts without resetting user settings.\n- Simplifies resolution settings and clarifies advanced scaling options.\n\n### iOS and tvOS\n\nThe 9.3.3-ports.6 builds are included unchanged.\n",
+          "downloadURL": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.3-ports.7/Ship-of-Harkinian-9.3.3-ports.6-iOS-unsigned.ipa",
           "size": 40362220,
           "minOSVersion": "15.0"
         }
@@ -424,12 +424,12 @@
       "tintColor": "#F59E0B",
       "versions": [
         {
-          "version": "0.7.1",
-          "buildVersion": "v0.7.1",
-          "date": "2026-12-31",
-          "localizedDescription": "## GLaDiOS v0.7.1 (`1023-gladios09`)\n\n[本次源码 · Source](https://github.com/GeekerwanLab/GLaDiOS/commit/d2202f10ab0d1f3036a3c48edb4d1e69cdac9b06) · [6 个已合入的 PR · Merged PRs](https://github.com/GeekerwanLab/GLaDiOS/compare/v0.7.0...v0.7.1) · [完整更新日志 · Changelog](https://github.com/GeekerwanLab/GLaDiOS/blob/v0.7.1/CHANGELOG.md)\n\n### 下载与更新 · Downloads and upgrades\n\n需要 iOS 或 iPadOS 18 及以上版本，内置 JIT 助手需要 26 及以上版本。下载对应平台的文件，用本版 [`SHA256SUMS`](https://github.com/GeekerwanLab/GLaDiOS/releases/download/v0.7.",
-          "downloadURL": "https://github.com/GeekerwanLab/GLaDiOS/releases/download/v0.7.1/GLaDiOS-1023-gladios09.ipa",
-          "size": 318239046,
+          "version": "0.7.2",
+          "buildVersion": "v0.7.2",
+          "date": "2027-01-02",
+          "localizedDescription": "## GLaDiOS v0.7.2 (`1023-gladios10`)\n\n[本次源码 · Source](https://github.com/GeekerwanLab/GLaDiOS/commit/5194c7230bcde03e083e1af4fe7fecf9a28f654d) · [14 个已合入的 PR · Merged PRs](https://github.com/GeekerwanLab/GLaDiOS/compare/v0.7.1...v0.7.2) · [完整更新日志 · Changelog](https://github.com/GeekerwanLab/GLaDiOS/blob/v0.7.2/CHANGELOG.md)\n\n### 下载与更新 · Downloads and upgrades\n\n需要 iOS 或 iPadOS 18 及以上版本，内置 JIT 助手需要 26 及以上版本。下载对应平台的文件，用本版 [`SHA256SUMS`](https://github.com/GeekerwanLab/GLaDiOS/releases/download/v0.7",
+          "downloadURL": "https://github.com/GeekerwanLab/GLaDiOS/releases/download/v0.7.2/GLaDiOS-1023-gladios10.ipa",
+          "size": 323557358,
           "minOSVersion": "15.0"
         }
       ],
